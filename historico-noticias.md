@@ -1800,3 +1800,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Forte chuva em Juiz de Fora neste domingo (29) provoca alagamentos e deixa a cidade em alerta](<https://www.rcwtv.com.br/noticia/forte-chuva-em-juiz-de-fora-provoca-alagamentos>) - *29/11/2026*
 - [Lula afirma em Brasília que vai manter investimentos na educação em novo mandato](<https://www.rcwtv.com.br/noticia/lula-afirma-em-brasilia-que-vai-manter-investimentos-na-educacao-em-novo-mandato>) - *29/11/2026*
 
+### Atualização de 30/11/2026
+- [Câmara Municipal define os quatro novos integrantes da segunda CPI da Saúde](<https://www.rcwtv.com.br/noticia/camara-municipal-define-os-quatro-novos-integrantes-da-segunda-cpi-da-saude>) - *30/11/2026*
+- [Geraldo Alckmin vai assumir o novo Ministério da Segurança Pública](<https://www.rcwtv.com.br/noticia/geraldo-alckmin-vai-assumir-o-novo-ministerio-da-seguranca-publica>) - *30/11/2026*
+- [Galeria Nívea Bracher recebe exposição Costurando memórias em Juiz de Fora](<https://www.rcwtv.com.br/noticia/galeria-nivea-bracher-recebe-exposicao-costurando-memorias-em-juiz-de-fora>) - *30/11/2026*
+- [Ministério Público denuncia quatro pessoas por latrocínio contra idosos](<https://www.rcwtv.com.br/noticia/ministerio-publico-denuncia-quatro-pessoas-por-latrocinio-contra-idosos>) - *30/11/2026*
+- [Minas Gerais mobiliza cidades para o Dia D contra o Aedes aegypti](<https://www.rcwtv.com.br/noticia/minas-gerais-mobiliza-cidades-para-o-dia-d-contra-o-aedes-aegypti>) - *30/11/2026*
+- [MPMG denuncia quatro pessoas por latrocínio e roubos contra idosos em Pedralva](<https://www.rcwtv.com.br/noticia/mpmg-denuncia-quatro-pessoas-por-latrocinio-e-roubos-contra-idosos-em-pedralva>) - *30/11/2026*
+- [Enchentes em Juiz de Fora somam 280 ocorrências e 70 interdições](<https://www.rcwtv.com.br/noticia/enchentes-em-juiz-de-fora-somam-280-ocorrencias-e-70-interdicoes>) - *30/11/2026*
+- [Governo de Minas realiza 1,5 mil atendimentos em ação de saúde masculina](<https://www.rcwtv.com.br/noticia/governo-de-minas-realiza-1-5-mil-atendimentos-em-acao-de-saude-masculina>) - *30/11/2026*
+- [Luiz Inácio Lula da Silva entrega títulos de domínio a comunidades quilombolas](<https://www.rcwtv.com.br/noticia/luiz-inacio-lula-da-silva-entrega-titulos-de-dominio-a-comunidades-quilombolas>) - *30/11/2026*
+- [Comissão da Câmara debate ações de proteção à infância na COP30](<https://www.rcwtv.com.br/noticia/comissao-da-camara-debate-acoes-de-protecao-a-infancia-na-cop30>) - *30/11/2026*
+- [Câmara de Juiz de Fora propõe cartazes em UBSs e UPAs sobre animais peçonhentos](<https://www.rcwtv.com.br/noticia/camara-de-juiz-de-fora-propoe-cartazes-em-ubss-e-upas-sobre-animais-peconhentos>) - *30/11/2026*
+- [JF Empregos abre novas oportunidades de trabalho com salários de até R$ 2.800](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-novas-oportunidades-de-trabalho-com-salarios-de-ate-r-2-800>) - *30/11/2026*
+- [Plataforma Vagou JF soma mais de 810 oportunidades de emprego](<https://www.rcwtv.com.br/noticia/plataforma-vagou-jf-soma-mais-de-810-oportunidades-de-emprego>) - *30/11/2026*
+- [Acordo judicial garante regularização do Conselho Tutelar de Almenara](<https://www.rcwtv.com.br/noticia/acordo-judicial-garante-regularizacao-do-conselho-tutelar-de-almenara>) - *30/11/2026*
+- [Brasileirão: Grêmio e Inter chegam no Z4 para a última rodada](<https://www.rcwtv.com.br/noticia/brasileirao-gremio-e-inter-chegam-no-z4-para-a-ultima-rodada>) - *30/11/2026*
+
