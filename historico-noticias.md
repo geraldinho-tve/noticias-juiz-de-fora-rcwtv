@@ -1783,3 +1783,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Região Norte tem abastecimento de água afetado por reparo emergencial em Juiz](<https://www.rcwtv.com.br/noticia/regiao-norte-tem-abastecimento-de-agua-afetado-por-reparo-emergencial-em-juiz>) - *28/11/2026*
 - [Justiça determina implantação de política de proteção animal em Rio Pardo de Minas](<https://www.rcwtv.com.br/noticia/justica-determina-implantacao-de-politica-de-protecao-animal-em-rio-pardo-de-minas>) - *28/11/2026*
 
+### Atualização de 29/11/2026
+- [Débora Gadotti Farah acompanha em Balneário Camboriú a eleição do Quinto Constitucional](<https://www.rcwtv.com.br/noticia/debora-gadotti-farah-acompanha-em-balneario-camboriu-a-eleicao-do-quinto-constitucional>) - *29/11/2026*
+- [Pluxee cancela cartões virtuais no Brasil após detectar acesso não autorizado](<https://www.rcwtv.com.br/noticia/pluxee-cancela-cartoes-virtuais-no-brasil-apos-detectar-acesso-nao-autorizado>) - *29/11/2026*
+- [Polícia Federal cumpre prisão preventiva na Operação Compliance Zero](<https://www.rcwtv.com.br/noticia/policia-federal-cumpre-prisao-preventiva-na-operacao-compliance-zero>) - *29/11/2026*
+- [Portal JF Empregos atualiza quadro com oportunidades de trabalho na Zona da Mata](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-atualiza-quadro-com-oportunidades-de-trabalho-na-zona-da-mata>) - *29/11/2026*
+- [Consequências do temporal: Cesama orienta a população a economizar água até a regularização do sistema](<https://www.rcwtv.com.br/noticia/consequencias-do-temporal-cesama-orienta-a-populacao-a-economizar-agua-ate-a-regularizacao-do-sistema>) - *29/11/2026*
+- [Alagamentos em Juiz de Fora escoam e equipes seguem em atendimento](<https://www.rcwtv.com.br/noticia/alagamentos-em-juiz-de-fora-escoam-e-equipes-seguem-em-atendimento>) - *29/11/2026*
+- [Portal JF Empregos abre oportunidades com salários de até R$ 2.800 nesta semana](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-800-nesta-semana>) - *29/11/2026*
+- [Juiz de Fora registra novembro mais chuvoso e mantém alerta máximo](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-novembro-mais-chuvoso-e-mantem-alerta-maximo>) - *29/11/2026*
+- [Estudantes de 18 áreas fazem a prova do Enade 2026 neste domingo em todo o país](<https://www.rcwtv.com.br/noticia/estudantes-de-18-areas-fazem-a-prova-do-enade-2026-neste-domingo-em-todo-o-pais>) - *29/11/2026*
+- [Ministério da Saúde debate estratégias para proteger trabalhadores contra o calor](<https://www.rcwtv.com.br/noticia/ministerio-da-saude-debate-estrategias-para-proteger-trabalhadores-contra-o-calor>) - *29/11/2026*
+- [Mega-Sena acumula e pode pagar R$ 88 milhões no concurso de terça-feira](<https://www.rcwtv.com.br/noticia/mega-sena-acumula-e-pode-pagar-r-88-milhoes-no-concurso-de-terca-feira>) - *29/11/2026*
+- [Portal JF Empregos abre oportunidades com contratação imediata e salários de até](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-contratacao-imediata-e-salarios-de-ate>) - *29/11/2026*
+- [Uma década de saudade: 10 anos após tragédia que abalou o País, Chapecoense lança portal digital e novo memorial](<https://www.rcwtv.com.br/noticia/uma-decada-de-saudade-10-anos-apos-tragedia-que-abalou-o-pais-chapecoense-lanca-portal-digital-e-novo-memorial>) - *29/11/2026*
+- [Forte chuva em Juiz de Fora neste domingo (29) provoca alagamentos e deixa a cidade em alerta](<https://www.rcwtv.com.br/noticia/forte-chuva-em-juiz-de-fora-provoca-alagamentos>) - *29/11/2026*
+- [Lula afirma em Brasília que vai manter investimentos na educação em novo mandato](<https://www.rcwtv.com.br/noticia/lula-afirma-em-brasilia-que-vai-manter-investimentos-na-educacao-em-novo-mandato>) - *29/11/2026*
+

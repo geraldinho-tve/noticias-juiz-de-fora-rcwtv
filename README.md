@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [JF Empregos abre novas oportunidades com salários de até R$ 3.000](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-novas-oportunidades-com-salarios-de-ate-r-3-000>)
-- 📰 [Polícia Militar lança Operação Compras Seguras para reforçar policiamento na Black](<https://www.rcwtv.com.br/noticia/policia-militar-lanca-operacao-compras-seguras-para-reforcar-policiamento-na-black>)
-- 📰 [Agentes comunitários de saúde fortalecem rastreamento de cânceres no SUS](<https://www.rcwtv.com.br/noticia/agentes-comunitarios-de-saude-fortalecem-rastreamento-de-canceres-no-sus>)
-- 📰 [Comarca de Inhapim reúne rede de proteção para debater combate à violência](<https://www.rcwtv.com.br/noticia/comarca-de-inhapim-reune-rede-de-protecao-para-debater-combate-a-violencia>)
-- 📰 [Corpo de Bombeiros realiza seminário em Sete Lagoas para fortalecer a gestão](<https://www.rcwtv.com.br/noticia/corpo-de-bombeiros-realiza-seminario-em-sete-lagoas-para-fortalecer-a-gestao>)
-- 📰 [Jardim Botânico lança aplicativo gratuito com mapas e agenda de eventos](<https://www.rcwtv.com.br/noticia/jardim-botanico-lanca-aplicativo-gratuito-com-mapas-e-agenda-de-eventos>)
-- 📰 [Ouro Preto sedia encontro da Corregedoria para debater saúde mental e magistratura](<https://www.rcwtv.com.br/noticia/ouro-preto-sedia-encontro-da-corregedoria-para-debater-saude-mental-e-magistratura>)
-- 📰 [MPMG recomenda que Ituiutaba garanta ultrassom morfológico pelo SUS](<https://www.rcwtv.com.br/noticia/mpmg-recomenda-que-ituiutaba-garanta-ultrassom-morfologico-pelo-sus>)
-- 📰 [Minas Gerais registra céu nublado e chuvas isoladas na sexta-feira (27)](<https://www.rcwtv.com.br/noticia/minas-gerais-registra-ceu-nublado-e-chuvas-isoladas-na-sexta-feira-27>)
-- 📰 [Indígenas e assentados cobram regularização fundiária no Parque do Rio Corrente](<https://www.rcwtv.com.br/noticia/indigenas-e-assentados-cobram-regularizacao-fundiaria-no-parque-do-rio-corrente>)
+- 📰 [Débora Gadotti Farah acompanha em Balneário Camboriú a eleição do Quinto Constitucional](<https://www.rcwtv.com.br/noticia/debora-gadotti-farah-acompanha-em-balneario-camboriu-a-eleicao-do-quinto-constitucional>)
+- 📰 [Pluxee cancela cartões virtuais no Brasil após detectar acesso não autorizado](<https://www.rcwtv.com.br/noticia/pluxee-cancela-cartoes-virtuais-no-brasil-apos-detectar-acesso-nao-autorizado>)
+- 📰 [Polícia Federal cumpre prisão preventiva na Operação Compliance Zero](<https://www.rcwtv.com.br/noticia/policia-federal-cumpre-prisao-preventiva-na-operacao-compliance-zero>)
+- 📰 [Portal JF Empregos atualiza quadro com oportunidades de trabalho na Zona da Mata](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-atualiza-quadro-com-oportunidades-de-trabalho-na-zona-da-mata>)
+- 📰 [Consequências do temporal: Cesama orienta a população a economizar água até a regularização do sistema](<https://www.rcwtv.com.br/noticia/consequencias-do-temporal-cesama-orienta-a-populacao-a-economizar-agua-ate-a-regularizacao-do-sistema>)
+- 📰 [Alagamentos em Juiz de Fora escoam e equipes seguem em atendimento](<https://www.rcwtv.com.br/noticia/alagamentos-em-juiz-de-fora-escoam-e-equipes-seguem-em-atendimento>)
+- 📰 [Portal JF Empregos abre oportunidades com salários de até R$ 2.800 nesta semana](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-800-nesta-semana>)
+- 📰 [Juiz de Fora registra novembro mais chuvoso e mantém alerta máximo](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-novembro-mais-chuvoso-e-mantem-alerta-maximo>)
+- 📰 [Estudantes de 18 áreas fazem a prova do Enade 2026 neste domingo em todo o país](<https://www.rcwtv.com.br/noticia/estudantes-de-18-areas-fazem-a-prova-do-enade-2026-neste-domingo-em-todo-o-pais>)
+- 📰 [Ministério da Saúde debate estratégias para proteger trabalhadores contra o calor](<https://www.rcwtv.com.br/noticia/ministerio-da-saude-debate-estrategias-para-proteger-trabalhadores-contra-o-calor>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
