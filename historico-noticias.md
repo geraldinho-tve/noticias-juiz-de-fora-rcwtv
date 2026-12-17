@@ -2120,3 +2120,8 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Besiktas volta a mirar Léo Pereira, que ainda não renovou com o Flamengo](<https://www.rcwtv.com.br/noticia/besiktas-volta-a-mirar-leo-pereira-que-ainda-nao-renovou-com-o-flamengo>) - *16/12/2026*
 - [Prefeitura de Juiz de Fora assina contrato para obra na Curva](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-assina-contrato-para-obra-na-curva>) - *16/12/2026*
 
+### Atualização de 16/12/2026
+- [E se o Neymar jogasse a “Master Liga” na Vila: e o Santos buscasse astros livres na Europa?](<https://www.rcwtv.com.br/noticia/e-se-o-neymar-jogasse-a-master-liga-na-vila-e-o-santos-buscasse-astros-livres-na-europa>) - *16/12/2026*
+- [Palmeiras negocia por Danilo, mas esbarra em pedida do Botafogo](<https://www.rcwtv.com.br/noticia/palmeiras-negocia-por-danilo-mas-esbarra-em-pedida-do-botafogo>) - *16/12/2026*
+- [Guanaes pede informações sobre Matheus Ferreira, e volante pode ganhar chance no São Paulo em 2027](<https://www.rcwtv.com.br/noticia/guanaes-pede-informacoes-sobre-matheus-ferreira-e-volante-pode-ganhar-chance-no-sao-paulo-em-2027>) - *16/12/2026*
+
