@@ -2159,3 +2159,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Câmara municipal Juiz de Fora analisa projeto para criar transporte](<https://www.rcwtv.com.br/noticia/camara-municipal-juiz-de-fora-analisa-projeto-para-criar-transporte>) - *17/12/2026*
 - [Servidores da PJF visitam complexo dos Arautos do Evangelho em Juiz](<https://www.rcwtv.com.br/noticia/servidores-da-pjf-visitam-complexo-dos-arautos-do-evangelho-em-juiz>) - *17/12/2026*
 
+### Atualização de 18/12/2026
+- [Polícia Civil prende militar reformado por ameaçar companheira](<https://www.rcwtv.com.br/noticia/policia-civil-prende-militar-reformado-por-ameacar-companheira>) - *18/12/2026*
+- [Vice-prefeito Marcelo Detoni comenta discussões sobre a sucessão](<https://www.rcwtv.com.br/noticia/vice-prefeito-marcelo-detoni-comenta-discussoes-sobre-a-sucessao>) - *18/12/2026*
+- [Resumo do Dia em Juiz de Fora (18/12): vagas, radares e saúde](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-18-12-vagas-radares-e-saude>) - *18/12/2026*
+- [Botafogo solicita à Justiça autorização para negociar 23 jogadores; veja valores mínimos de venda](<https://www.rcwtv.com.br/noticia/botafogo-solicita-a-justica-autorizacao-para-negociar-23-jogadores-veja-valores-minimos-de-venda>) - *18/12/2026*
+- [2ª Corrida da Drogaria Souza altera trânsito na Cidade Alta neste](<https://www.rcwtv.com.br/noticia/2-corrida-da-drogaria-souza-altera-transito-na-cidade-alta-neste>) - *18/12/2026*
+- [Portal JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-90085>) - *18/12/2026*
+- [Vitinho assume presidência e Maurício Delgado relatoria da segunda](<https://www.rcwtv.com.br/noticia/vitinho-assume-presidencia-e-mauricio-delgado-relatoria-da-segunda>) - *18/12/2026*
+- [Prefeitura de Juiz de Fora debate obras do Periferia Viva](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-debate-obras-do-periferia-viva>) - *18/12/2026*
+- [JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-90082>) - *18/12/2026*
+- [Governo de Minas entrega 83 veículos para renovar frota da Educação](<https://www.rcwtv.com.br/noticia/governo-de-minas-entrega-83-veiculos-para-renovar-frota-da-educacao>) - *18/12/2026*
+- [MPMG ajuíza ação para anular contratação de escritório em Salinas](<https://www.rcwtv.com.br/noticia/mpmg-ajuiza-acao-para-anular-contratacao-de-escritorio-em-salinas>) - *18/12/2026*
+- [Cinema Alameda encerra programação com curta e telefilme](<https://www.rcwtv.com.br/noticia/cinema-alameda-encerra-programacao-com-curta-e-telefilme>) - *18/12/2026*
+- [Portal JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-90078>) - *18/12/2026*
+- [Enem PPL registra recorde em Minas Gerais com mais de 10 mil](<https://www.rcwtv.com.br/noticia/enem-ppl-registra-recorde-em-minas-gerais-com-mais-de-10-mil>) - *18/12/2026*
+- [Judiciário acolhe recursos da Prefeitura de Juiz de Fora e reajuste](<https://www.rcwtv.com.br/noticia/judiciario-acolhe-recursos-da-prefeitura-de-juiz-de-fora-e-reajuste>) - *18/12/2026*
+
