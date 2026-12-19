@@ -2176,3 +2176,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Enem PPL registra recorde em Minas Gerais com mais de 10 mil](<https://www.rcwtv.com.br/noticia/enem-ppl-registra-recorde-em-minas-gerais-com-mais-de-10-mil>) - *18/12/2026*
 - [Judiciário acolhe recursos da Prefeitura de Juiz de Fora e reajuste](<https://www.rcwtv.com.br/noticia/judiciario-acolhe-recursos-da-prefeitura-de-juiz-de-fora-e-reajuste>) - *18/12/2026*
 
+### Atualização de 19/12/2026
+- [Morador enfrenta risco de perder plano de saúde após suspensão](<https://www.rcwtv.com.br/noticia/morador-enfrenta-risco-de-perder-plano-de-saude-apos-suspensao>) - *19/12/2026*
+- [Piscina em Matias Barbosa abre ao público neste sábado](<https://www.rcwtv.com.br/noticia/piscina-em-matias-barbosa-abre-ao-publico-neste-sabado>) - *19/12/2026*
+- [Governo de Minas premia destaques do esporte estadual em cerimônia](<https://www.rcwtv.com.br/noticia/governo-de-minas-premia-destaques-do-esporte-estadual-em-cerimonia>) - *19/12/2026*
+- [Weize Baterias oferece atendimento 24 horas e entrega grátis em Juiz](<https://www.rcwtv.com.br/noticia/weize-baterias-oferece-atendimento-24-horas-e-entrega-gratis-em-juiz>) - *19/12/2026*
+- [Nauana Silva dá show, conquista ouro inédito no World Masters de Judô e encerra jejum do Brasil](<https://www.rcwtv.com.br/noticia/nauana-silva-da-show-conquista-ouro-inedito-no-world-masters-de-judo-e-encerra-jejum-do-brasil>) - *19/12/2026*
+- [Avenida Deusdedith Salgado tem trânsito interditado após manobra](<https://www.rcwtv.com.br/noticia/avenida-deusdedith-salgado-tem-transito-interditado-apos-manobra>) - *19/12/2026*
+- [Produtores do Triângulo e Alto Paranaíba acessam R$ 3,3 bilhões](<https://www.rcwtv.com.br/noticia/produtores-do-triangulo-e-alto-paranaiba-acessam-r-3-3-bilhoes>) - *19/12/2026*
+- [Carreta bloqueia trânsito no sentido BR-040 após manobra inadequada](<https://www.rcwtv.com.br/noticia/carreta-bloqueia-transito-no-sentido-br-040-apos-manobra-inadequada>) - *19/12/2026*
+- [Cidade de Paraibuna passava a se chamar Juiz de Fora há 161 anos](<https://www.rcwtv.com.br/noticia/cidade-de-paraibuna-passava-a-se-chamar-juiz-de-fora-ha-161-anos>) - *19/12/2026*
+- [Juiz de Fora ganha espaço de acolhimento para o público LGBTQIA+](<https://www.rcwtv.com.br/noticia/juiz-de-fora-ganha-espaco-de-acolhimento-para-o-publico-lgbtqia>) - *19/12/2026*
+- [Juiz de Fora teve o primeiro sistema telefônico de Minas Gerais](<https://www.rcwtv.com.br/noticia/juiz-de-fora-teve-o-primeiro-sistema-telefonico-de-minas-gerais>) - *19/12/2026*
+- [Cyberbullying: como reconhecer ataques e buscar ajuda](<https://www.rcwtv.com.br/noticia/cyberbullying-como-reconhecer-ataques-e-buscar-ajuda>) - *19/12/2026*
+- [Prefeitura retira doze veículos abandonados das ruas em Juiz de Fora](<https://www.rcwtv.com.br/noticia/prefeitura-retira-doze-veiculos-abandonados-das-ruas-em-juiz-de-fora>) - *19/12/2026*
+- [Estudantes de jornalismo vencem Prêmio Fundação FEAC 2026](<https://www.rcwtv.com.br/noticia/estudantes-de-jornalismo-vencem-premio-fundacao-feac-2026>) - *19/12/2026*
+- [São Judas recebe o DevFest Santos 2026 com foco em tecnologia](<https://www.rcwtv.com.br/noticia/sao-judas-recebe-o-devfest-santos-2026-com-foco-em-tecnologia>) - *19/12/2026*
+

@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Polícia Civil prende militar reformado por ameaçar companheira](<https://www.rcwtv.com.br/noticia/policia-civil-prende-militar-reformado-por-ameacar-companheira>)
-- 📰 [Vice-prefeito Marcelo Detoni comenta discussões sobre a sucessão](<https://www.rcwtv.com.br/noticia/vice-prefeito-marcelo-detoni-comenta-discussoes-sobre-a-sucessao>)
-- 📰 [Resumo do Dia em Juiz de Fora (18/12): vagas, radares e saúde](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-18-12-vagas-radares-e-saude>)
-- 📰 [Botafogo solicita à Justiça autorização para negociar 23 jogadores; veja valores mínimos de venda](<https://www.rcwtv.com.br/noticia/botafogo-solicita-a-justica-autorizacao-para-negociar-23-jogadores-veja-valores-minimos-de-venda>)
-- 📰 [2ª Corrida da Drogaria Souza altera trânsito na Cidade Alta neste](<https://www.rcwtv.com.br/noticia/2-corrida-da-drogaria-souza-altera-transito-na-cidade-alta-neste>)
-- 📰 [Portal JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-90085>)
-- 📰 [Vitinho assume presidência e Maurício Delgado relatoria da segunda](<https://www.rcwtv.com.br/noticia/vitinho-assume-presidencia-e-mauricio-delgado-relatoria-da-segunda>)
-- 📰 [Prefeitura de Juiz de Fora debate obras do Periferia Viva](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-debate-obras-do-periferia-viva>)
-- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-90082>)
-- 📰 [Governo de Minas entrega 83 veículos para renovar frota da Educação](<https://www.rcwtv.com.br/noticia/governo-de-minas-entrega-83-veiculos-para-renovar-frota-da-educacao>)
+- 📰 [Morador enfrenta risco de perder plano de saúde após suspensão](<https://www.rcwtv.com.br/noticia/morador-enfrenta-risco-de-perder-plano-de-saude-apos-suspensao>)
+- 📰 [Piscina em Matias Barbosa abre ao público neste sábado](<https://www.rcwtv.com.br/noticia/piscina-em-matias-barbosa-abre-ao-publico-neste-sabado>)
+- 📰 [Governo de Minas premia destaques do esporte estadual em cerimônia](<https://www.rcwtv.com.br/noticia/governo-de-minas-premia-destaques-do-esporte-estadual-em-cerimonia>)
+- 📰 [Weize Baterias oferece atendimento 24 horas e entrega grátis em Juiz](<https://www.rcwtv.com.br/noticia/weize-baterias-oferece-atendimento-24-horas-e-entrega-gratis-em-juiz>)
+- 📰 [Nauana Silva dá show, conquista ouro inédito no World Masters de Judô e encerra jejum do Brasil](<https://www.rcwtv.com.br/noticia/nauana-silva-da-show-conquista-ouro-inedito-no-world-masters-de-judo-e-encerra-jejum-do-brasil>)
+- 📰 [Avenida Deusdedith Salgado tem trânsito interditado após manobra](<https://www.rcwtv.com.br/noticia/avenida-deusdedith-salgado-tem-transito-interditado-apos-manobra>)
+- 📰 [Produtores do Triângulo e Alto Paranaíba acessam R$ 3,3 bilhões](<https://www.rcwtv.com.br/noticia/produtores-do-triangulo-e-alto-paranaiba-acessam-r-3-3-bilhoes>)
+- 📰 [Carreta bloqueia trânsito no sentido BR-040 após manobra inadequada](<https://www.rcwtv.com.br/noticia/carreta-bloqueia-transito-no-sentido-br-040-apos-manobra-inadequada>)
+- 📰 [Cidade de Paraibuna passava a se chamar Juiz de Fora há 161 anos](<https://www.rcwtv.com.br/noticia/cidade-de-paraibuna-passava-a-se-chamar-juiz-de-fora-ha-161-anos>)
+- 📰 [Juiz de Fora ganha espaço de acolhimento para o público LGBTQIA+](<https://www.rcwtv.com.br/noticia/juiz-de-fora-ganha-espaco-de-acolhimento-para-o-publico-lgbtqia>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
