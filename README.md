@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
+- 📰 [Biolab assina acordo para adquirir a MedQuímica e fábrica em Juiz](<https://www.rcwtv.com.br/noticia/biolab-assina-acordo-para-adquirir-a-medquimica-e-fabrica-em-juiz>)
+- 📰 [Conselheiro Lafaiete firma acordo para implantar o projeto Olho Vivo](<https://www.rcwtv.com.br/noticia/conselheiro-lafaiete-firma-acordo-para-implantar-o-projeto-olho-vivo>)
+- 📰 [Conselheiro Lafaiete firma acordo para implantar sistema](<https://www.rcwtv.com.br/noticia/conselheiro-lafaiete-firma-acordo-para-implantar-sistema>)
+- 📰 [Pedido de abertura da CPI dos Repasses da Saúde reúne oito](<https://www.rcwtv.com.br/noticia/pedido-de-abertura-da-cpi-dos-repasses-da-saude-reune-oito>)
+- 📰 [Motorista perde controle de caminhonete L200 e atinge veículos](<https://www.rcwtv.com.br/noticia/motorista-perde-controle-de-caminhonete-l200-e-atinge-veiculos>)
+- 📰 [Pesquisa da UFJF investiga materiais para tornar casas mais frescas](<https://www.rcwtv.com.br/noticia/pesquisa-da-ufjf-investiga-materiais-para-tornar-casas-mais-frescas>)
+- 📰 [Sistema S pode perder 5 mil vagas em Minas Gerais devido a ajuste](<https://www.rcwtv.com.br/noticia/sistema-s-pode-perder-5-mil-vagas-em-minas-gerais-devido-a-ajuste>)
 - 📰 [Morador enfrenta risco de perder plano de saúde após suspensão](<https://www.rcwtv.com.br/noticia/morador-enfrenta-risco-de-perder-plano-de-saude-apos-suspensao>)
 - 📰 [Piscina em Matias Barbosa abre ao público neste sábado](<https://www.rcwtv.com.br/noticia/piscina-em-matias-barbosa-abre-ao-publico-neste-sabado>)
 - 📰 [Governo de Minas premia destaques do esporte estadual em cerimônia](<https://www.rcwtv.com.br/noticia/governo-de-minas-premia-destaques-do-esporte-estadual-em-cerimonia>)
-- 📰 [Weize Baterias oferece atendimento 24 horas e entrega grátis em Juiz](<https://www.rcwtv.com.br/noticia/weize-baterias-oferece-atendimento-24-horas-e-entrega-gratis-em-juiz>)
-- 📰 [Nauana Silva dá show, conquista ouro inédito no World Masters de Judô e encerra jejum do Brasil](<https://www.rcwtv.com.br/noticia/nauana-silva-da-show-conquista-ouro-inedito-no-world-masters-de-judo-e-encerra-jejum-do-brasil>)
-- 📰 [Avenida Deusdedith Salgado tem trânsito interditado após manobra](<https://www.rcwtv.com.br/noticia/avenida-deusdedith-salgado-tem-transito-interditado-apos-manobra>)
-- 📰 [Produtores do Triângulo e Alto Paranaíba acessam R$ 3,3 bilhões](<https://www.rcwtv.com.br/noticia/produtores-do-triangulo-e-alto-paranaiba-acessam-r-3-3-bilhoes>)
-- 📰 [Carreta bloqueia trânsito no sentido BR-040 após manobra inadequada](<https://www.rcwtv.com.br/noticia/carreta-bloqueia-transito-no-sentido-br-040-apos-manobra-inadequada>)
-- 📰 [Cidade de Paraibuna passava a se chamar Juiz de Fora há 161 anos](<https://www.rcwtv.com.br/noticia/cidade-de-paraibuna-passava-a-se-chamar-juiz-de-fora-ha-161-anos>)
-- 📰 [Juiz de Fora ganha espaço de acolhimento para o público LGBTQIA+](<https://www.rcwtv.com.br/noticia/juiz-de-fora-ganha-espaco-de-acolhimento-para-o-publico-lgbtqia>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

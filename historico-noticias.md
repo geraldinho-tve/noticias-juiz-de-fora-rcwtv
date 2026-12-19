@@ -2193,3 +2193,12 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Estudantes de jornalismo vencem Prêmio Fundação FEAC 2026](<https://www.rcwtv.com.br/noticia/estudantes-de-jornalismo-vencem-premio-fundacao-feac-2026>) - *19/12/2026*
 - [São Judas recebe o DevFest Santos 2026 com foco em tecnologia](<https://www.rcwtv.com.br/noticia/sao-judas-recebe-o-devfest-santos-2026-com-foco-em-tecnologia>) - *19/12/2026*
 
+### Atualização de 19/12/2026
+- [Biolab assina acordo para adquirir a MedQuímica e fábrica em Juiz](<https://www.rcwtv.com.br/noticia/biolab-assina-acordo-para-adquirir-a-medquimica-e-fabrica-em-juiz>) - *19/12/2026*
+- [Conselheiro Lafaiete firma acordo para implantar o projeto Olho Vivo](<https://www.rcwtv.com.br/noticia/conselheiro-lafaiete-firma-acordo-para-implantar-o-projeto-olho-vivo>) - *19/12/2026*
+- [Conselheiro Lafaiete firma acordo para implantar sistema](<https://www.rcwtv.com.br/noticia/conselheiro-lafaiete-firma-acordo-para-implantar-sistema>) - *19/12/2026*
+- [Pedido de abertura da CPI dos Repasses da Saúde reúne oito](<https://www.rcwtv.com.br/noticia/pedido-de-abertura-da-cpi-dos-repasses-da-saude-reune-oito>) - *19/12/2026*
+- [Motorista perde controle de caminhonete L200 e atinge veículos](<https://www.rcwtv.com.br/noticia/motorista-perde-controle-de-caminhonete-l200-e-atinge-veiculos>) - *19/12/2026*
+- [Pesquisa da UFJF investiga materiais para tornar casas mais frescas](<https://www.rcwtv.com.br/noticia/pesquisa-da-ufjf-investiga-materiais-para-tornar-casas-mais-frescas>) - *19/12/2026*
+- [Sistema S pode perder 5 mil vagas em Minas Gerais devido a ajuste](<https://www.rcwtv.com.br/noticia/sistema-s-pode-perder-5-mil-vagas-em-minas-gerais-devido-a-ajuste>) - *19/12/2026*
+
