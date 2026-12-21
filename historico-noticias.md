@@ -2233,3 +2233,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Casa desaba no bairro Granbery, em Juiz de Fora; ainda não há informações sobre vítimas](<https://www.rcwtv.com.br/noticia/predio-desaba-no-bairro-granbery-em-juiz-de-fora-ainda-nao-ha-informacoes-sobre-vitimas>) - *20/12/2026*
 - [BOMBA NO CALENDÁRIO! CBF ESCANCARA O BRASILEIRÃO 2027 E EXIGE PARADA POR CAUSA DA COPA](<https://www.rcwtv.com.br/noticia/bomba-no-calendario-cbf-escancara-o-brasileirao-2027-e-exige-parada-por-causa-da-copa>) - *20/12/2026*
 
+### Atualização de 21/12/2026
+- [Cinco pessoas ficam feridas após desabamento de casa no bairro Borboleta](<https://www.rcwtv.com.br/noticia/cinco-pessoas-ficam-feridas-apos-desabamento-de-casa-no-bairro-borboleta>) - *21/12/2026*
+- [Após domingo trágico, JF segue sob alerta laranja de tempestade com ventos de até 100 km/h](<https://www.rcwtv.com.br/noticia/apos-domingo-tragico-jf-segue-sob-alerta-laranja-de-tempestade-com-ventos-de-ate-100-km-h>) - *21/12/2026*
+- [Justiça determina medidas emergenciais após derramamento de 5 mil litros de produto tóxico](<https://www.rcwtv.com.br/noticia/justica-determina-medidas-emergenciais-apos-derramamento-de-5-mil-litros-de-produto-toxico>) - *21/12/2026*
+- [PRF apreende 19 tabletes de skunk em carro na BR-262 em Abre Campo](<https://www.rcwtv.com.br/noticia/prf-apreende-19-tabletes-de-skunk-em-carro-na-br-262-em-abre-campo>) - *21/12/2026*
+- [Corpo de Bombeiros realiza passagem de comando em Resplendor](<https://www.rcwtv.com.br/noticia/corpo-de-bombeiros-realiza-passagem-de-comando-em-resplendor>) - *21/12/2026*
+- [Governo de Minas fortalece programa de apoio à saúde mental para servidores estaduais](<https://www.rcwtv.com.br/noticia/governo-de-minas-fortalece-programa-de-apoio-a-saude-mental-para-servidores-estaduais>) - *21/12/2026*
+- [Inauguração do Centro de Referência LGBTQIA+ Tynna Medsan é adiada após desabamentos](<https://www.rcwtv.com.br/noticia/inauguracao-do-centro-de-referencia-lgbtqia-tynna-medsan-e-adiada-apos-desabamentos>) - *21/12/2026*
+- [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana-90336>) - *21/12/2026*
+- [Corpo de homem sem identificação é encontrado no Rio Paraibuna](<https://www.rcwtv.com.br/noticia/corpo-de-homem-sem-identificacao-e-encontrado-no-rio-paraibuna>) - *21/12/2026*
+- [NFL: Panthers e Jaguars garantem divisões, Lions vencem Vikings e Ravens e Steelers empatam](<https://www.rcwtv.com.br/noticia/nfl-panthers-e-jaguars-garantem-divisoes-lions-vencem-vikings-e-ravens-e-steelers-empatam>) - *21/12/2026*
+- [Secretaria de Educação lamenta falecimento de professora em Juiz de Fora](<https://www.rcwtv.com.br/noticia/secretaria-de-educacao-lamenta-falecimento-de-professora-em-juiz-de-fora>) - *21/12/2026*
+- [Mulher de 33 anos é morta no distrito de Valadares e ex-companheiro é preso](<https://www.rcwtv.com.br/noticia/mulher-de-33-anos-e-morta-no-distrito-de-valadares-e-ex-companheiro-e-preso>) - *21/12/2026*
+- [JF Empregos abre vagas com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000-nesta-semana-90331>) - *21/12/2026*
+- [Unidades de Atendimento Integrado mudam atendimento no recesso de fim de ano](<https://www.rcwtv.com.br/noticia/unidades-de-atendimento-integrado-mudam-atendimento-no-recesso-de-fim-de-ano>) - *21/12/2026*
+- [Carro e moto batem em cruzamento no Bairu após veículo tentar sair de vaga](<https://www.rcwtv.com.br/noticia/carro-e-moto-batem-em-cruzamento-no-bairu-apos-veiculo-tentar-sair-de-vaga>) - *21/12/2026*
+

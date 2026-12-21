@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [JF Empregos abre oportunidades em Juiz de Fora com salários de até R$ 2 mil](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-em-juiz-de-fora-com-salarios-de-ate-r-2-mil>)
-- 📰 [HPS de Juiz de Fora restringe atendimentos após desabamentos neste domingo](<https://www.rcwtv.com.br/noticia/hps-de-juiz-de-fora-restringe-atendimentos-apos-desabamentos-neste-domingo>)
-- 📰 [Horóscopo de hoje (20/12/2026): previsões para todos os signos](<https://www.rcwtv.com.br/noticia/horoscopo-de-hoje-20-12-2026-previsoes-para-todos-os-signos-90200>)
-- 📰 [Horóscopo de hoje (20/12/2026): previsões para todos os signos](<https://www.rcwtv.com.br/noticia/horoscopo-de-hoje-20-12-2026-previsoes-para-todos-os-signos>)
-- 📰 [Novo desabamento é registrado em Juiz de Fora neste domingo](<https://www.rcwtv.com.br/noticia/novo-desabamento-e-registrado-em-juiz-de-fora-neste-domingo>)
-- 📰 [UFJF recebe R$ 1,35 milhão para desenvolver método alternativo ao uso de animais](<https://www.rcwtv.com.br/noticia/ufjf-recebe-r-1-35-milhao-para-desenvolver-metodo-alternativo-ao-uso-de-animais>)
-- 📰 [Casa desaba na Rua José Lourenço e equipes atuam no bairro Borboleta](<https://www.rcwtv.com.br/noticia/casa-desaba-na-rua-jose-lourenco-e-equipes-atuam-no-bairro-borboleta>)
-- 📰 [Associação de Moradores do Granbery diz que já alertava para riscos após desabamento em JF](<https://www.rcwtv.com.br/noticia/associacao-de-moradores-do-granbery-diz-que-ja-alertava-para-riscos-apos-desabamento-em-jf>)
-- 📰 [Botafogo acerta contratação de Rodrigo Caetano como CEO de futebol](<https://www.rcwtv.com.br/noticia/botafogo-acerta-contratacao-de-rodrigo-caetano-como-ceo-de-futebol>)
-- 📰 [Camping de basquete reúne jovens na Arena Faefid da UFJF](<https://www.rcwtv.com.br/noticia/camping-de-basquete-reune-jovens-na-arena-faefid-da-ufjf>)
+- 📰 [Cinco pessoas ficam feridas após desabamento de casa no bairro Borboleta](<https://www.rcwtv.com.br/noticia/cinco-pessoas-ficam-feridas-apos-desabamento-de-casa-no-bairro-borboleta>)
+- 📰 [Após domingo trágico, JF segue sob alerta laranja de tempestade com ventos de até 100 km/h](<https://www.rcwtv.com.br/noticia/apos-domingo-tragico-jf-segue-sob-alerta-laranja-de-tempestade-com-ventos-de-ate-100-km-h>)
+- 📰 [Justiça determina medidas emergenciais após derramamento de 5 mil litros de produto tóxico](<https://www.rcwtv.com.br/noticia/justica-determina-medidas-emergenciais-apos-derramamento-de-5-mil-litros-de-produto-toxico>)
+- 📰 [PRF apreende 19 tabletes de skunk em carro na BR-262 em Abre Campo](<https://www.rcwtv.com.br/noticia/prf-apreende-19-tabletes-de-skunk-em-carro-na-br-262-em-abre-campo>)
+- 📰 [Corpo de Bombeiros realiza passagem de comando em Resplendor](<https://www.rcwtv.com.br/noticia/corpo-de-bombeiros-realiza-passagem-de-comando-em-resplendor>)
+- 📰 [Governo de Minas fortalece programa de apoio à saúde mental para servidores estaduais](<https://www.rcwtv.com.br/noticia/governo-de-minas-fortalece-programa-de-apoio-a-saude-mental-para-servidores-estaduais>)
+- 📰 [Inauguração do Centro de Referência LGBTQIA+ Tynna Medsan é adiada após desabamentos](<https://www.rcwtv.com.br/noticia/inauguracao-do-centro-de-referencia-lgbtqia-tynna-medsan-e-adiada-apos-desabamentos>)
+- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana-90336>)
+- 📰 [Corpo de homem sem identificação é encontrado no Rio Paraibuna](<https://www.rcwtv.com.br/noticia/corpo-de-homem-sem-identificacao-e-encontrado-no-rio-paraibuna>)
+- 📰 [NFL: Panthers e Jaguars garantem divisões, Lions vencem Vikings e Ravens e Steelers empatam](<https://www.rcwtv.com.br/noticia/nfl-panthers-e-jaguars-garantem-divisoes-lions-vencem-vikings-e-ravens-e-steelers-empatam>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
