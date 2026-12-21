@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Rio Paraibuna enfrenta degradação e milhões de metros cúbicos](<https://www.rcwtv.com.br/noticia/rio-paraibuna-enfrenta-degradacao-e-milhoes-de-metros-cubicos>)
-- 📰 [Museu de Arte Murilo Mendes completa 21 anos de preservação cultural](<https://www.rcwtv.com.br/noticia/museu-de-arte-murilo-mendes-completa-21-anos-de-preservacao-cultural>)
-- 📰 [Portal JF Empregos abre oportunidades com salários de até R$ 3.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-3-000>)
-- 📰 [A conta para os 45 pontos no Brasileirão 2027 já começou! São Paulo estreiará contra Ceni e já tem problemas para o Majestoso](<https://www.rcwtv.com.br/noticia/a-conta-para-os-45-pontos-no-brasileirao-2027-ja-comecou-sao-paulo-estreiara-contra-ceni-e-ja-tem-problemas-para-o-majestoso>)
-- 📰 [Familiares buscam por Bianca, de 49 anos, desaparecida em Juiz](<https://www.rcwtv.com.br/noticia/familiares-buscam-por-bianca-de-49-anos-desaparecida-em-juiz>)
-- 📰 [Vice-prefeito de Juiz de Fora diz que não integra núcleo de Margarida](<https://www.rcwtv.com.br/noticia/vice-prefeito-de-juiz-de-fora-diz-que-nao-integra-nucleo-de-margarida>)
-- 📰 [Prefeitura de Juiz de Fora abre 146 vagas de emprego no portal Vagou](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-abre-146-vagas-de-emprego-no-portal-vagou>)
-- 📰 [Cleitinho Azevedo prevê calamidade financeira no Governo de Minas](<https://www.rcwtv.com.br/noticia/cleitinho-azevedo-preve-calamidade-financeira-no-governo-de-minas>)
-- 📰 [JF Empregos abre vagas com contratação imediata e salários de até R$](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-contratacao-imediata-e-salarios-de-ate-r-90151>)
-- 📰 [Aeroporto da Serrinha foi inaugurado por Juscelino Kubitschek em 1958](<https://www.rcwtv.com.br/noticia/aeroporto-da-serrinha-foi-inaugurado-por-juscelino-kubitschek-em-1958>)
+- 📰 [JF Empregos abre oportunidades em Juiz de Fora com salários de até R$ 2 mil](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-em-juiz-de-fora-com-salarios-de-ate-r-2-mil>)
+- 📰 [HPS de Juiz de Fora restringe atendimentos após desabamentos neste domingo](<https://www.rcwtv.com.br/noticia/hps-de-juiz-de-fora-restringe-atendimentos-apos-desabamentos-neste-domingo>)
+- 📰 [Horóscopo de hoje (20/12/2026): previsões para todos os signos](<https://www.rcwtv.com.br/noticia/horoscopo-de-hoje-20-12-2026-previsoes-para-todos-os-signos-90200>)
+- 📰 [Horóscopo de hoje (20/12/2026): previsões para todos os signos](<https://www.rcwtv.com.br/noticia/horoscopo-de-hoje-20-12-2026-previsoes-para-todos-os-signos>)
+- 📰 [Novo desabamento é registrado em Juiz de Fora neste domingo](<https://www.rcwtv.com.br/noticia/novo-desabamento-e-registrado-em-juiz-de-fora-neste-domingo>)
+- 📰 [UFJF recebe R$ 1,35 milhão para desenvolver método alternativo ao uso de animais](<https://www.rcwtv.com.br/noticia/ufjf-recebe-r-1-35-milhao-para-desenvolver-metodo-alternativo-ao-uso-de-animais>)
+- 📰 [Casa desaba na Rua José Lourenço e equipes atuam no bairro Borboleta](<https://www.rcwtv.com.br/noticia/casa-desaba-na-rua-jose-lourenco-e-equipes-atuam-no-bairro-borboleta>)
+- 📰 [Associação de Moradores do Granbery diz que já alertava para riscos após desabamento em JF](<https://www.rcwtv.com.br/noticia/associacao-de-moradores-do-granbery-diz-que-ja-alertava-para-riscos-apos-desabamento-em-jf>)
+- 📰 [Botafogo acerta contratação de Rodrigo Caetano como CEO de futebol](<https://www.rcwtv.com.br/noticia/botafogo-acerta-contratacao-de-rodrigo-caetano-como-ceo-de-futebol>)
+- 📰 [Camping de basquete reúne jovens na Arena Faefid da UFJF](<https://www.rcwtv.com.br/noticia/camping-de-basquete-reune-jovens-na-arena-faefid-da-ufjf>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
