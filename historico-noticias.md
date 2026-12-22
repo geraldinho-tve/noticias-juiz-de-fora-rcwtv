@@ -2267,3 +2267,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Corpo em estado de decomposição é localizado no Rio Paraibuna em Juiz de Fora](<https://www.rcwtv.com.br/noticia/corpo-em-estado-de-decomposicao-e-localizado-no-rio-paraibuna-em-juiz-de-fora>) - *21/12/2026*
 - [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana-90364>) - *21/12/2026*
 
+### Atualização de 22/12/2026
+- [Polícia investiga feminicídio de mulher de 33 anos em distrito de Juiz de Fora](<https://www.rcwtv.com.br/noticia/policia-investiga-feminicidio-de-mulher-de-33-anos-em-distrito-de-juiz-de-fora>) - *22/12/2026*
+- [Minas Gerais debate novas estratégias para a assistência farmacêutica em oncologia no SUS](<https://www.rcwtv.com.br/noticia/minas-gerais-debate-novas-estrategias-para-a-assistencia-farmaceutica-em-oncologia-no-sus>) - *22/12/2026*
+- [Universidade Federal de Juiz de Fora abre inscrições para mestrados e doutorados](<https://www.rcwtv.com.br/noticia/universidade-federal-de-juiz-de-fora-abre-inscricoes-para-mestrados-e-doutorados>) - *22/12/2026*
+- [Polícia Civil prende suspeito de série de furtos de veículos na capital e região](<https://www.rcwtv.com.br/noticia/policia-civil-prende-suspeito-de-serie-de-furtos-de-veiculos-na-capital-e-regiao>) - *22/12/2026*
+- [Espetáculo os saltimbancos estreia no teatro paschoal Carlos magno em Juiz de Fora](<https://www.rcwtv.com.br/noticia/espetaculo-os-saltimbancos-estreia-no-teatro-paschoal-carlos-magno-em-juiz-de-fora>) - *22/12/2026*
+- [JF Vôlei enfrenta o Ilhabela Milclean Vôlei nesta terça-feira pelo último jogo de 2026](<https://www.rcwtv.com.br/noticia/jf-volei-enfrenta-o-ilhabela-milclean-volei-nesta-terca-feira-pelo-ultimo-jogo-de-2026>) - *22/12/2026*
+- [Juiz de Fora registra o maior volume de chuva em um único dia neste mês de dezembro](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-o-maior-volume-de-chuva-em-um-unico-dia-neste-mes-de-dezembro>) - *22/12/2026*
+- [Minas Gerais inaugura sala de monitoramento climático com investimento de R$ 150 milhões em Belo Horizonte](<https://www.rcwtv.com.br/noticia/minas-gerais-inaugura-sala-de-monitoramento-climatico-com-investimento-de-r-150-milhoes-em-belo-horizonte>) - *22/12/2026*
+- [Minas Gerais prorroga matrículas do Trilhas de Futuro até 08/01](<https://www.rcwtv.com.br/noticia/minas-gerais-prorroga-matriculas-do-trilhas-de-futuro-ate-08-01>) - *22/12/2026*
+- [Estudantes do colégio João XXIII são premiados na olimpíada de matemática](<https://www.rcwtv.com.br/noticia/estudantes-do-colegio-joao-xxiii-sao-premiados-na-olimpiada-de-matematica>) - *22/12/2026*
+- [Polícia Civil de Minas Gerais realiza formatura de novos técnicos-assistentes](<https://www.rcwtv.com.br/noticia/policia-civil-de-minas-gerais-realiza-formatura-de-novos-tecnicos-assistentes>) - *22/12/2026*
+- [Para ficar de olho: Fabiano pode ser a próxima joia do Palmeiras a despontar em 2027](<https://www.rcwtv.com.br/noticia/para-ficar-de-olho-fabiano-pode-ser-a-proxima-joia-do-palmeiras-a-despontar-em-2027>) - *22/12/2026*
+- [Operação Guarda Presente amplia patrulhamento preventivo em Juiz de Fora](<https://www.rcwtv.com.br/noticia/operacao-guarda-presente-amplia-patrulhamento-preventivo-em-juiz-de-fora>) - *22/12/2026*
+- [Polícia Militar prende suspeitos, apreende motos e munições em cinco cidades mineiras](<https://www.rcwtv.com.br/noticia/policia-militar-prende-suspeitos-apreende-motos-e-municoes-em-cinco-cidades-mineiras>) - *22/12/2026*
+- [Polícia Militar prende suspeitos e apreende drogas, arma e moto clonada em Ubá, Rio Pomba e Guarani](<https://www.rcwtv.com.br/noticia/policia-militar-prende-suspeitos-e-apreende-drogas-arma-e-moto-clonada-em-uba-rio-pomba-e-guarani>) - *22/12/2026*
+

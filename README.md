@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Defesa Civil intercala 54 unidades e decreta calamidade após desabamentos](<https://www.rcwtv.com.br/noticia/defesa-civil-intercala-54-unidades-e-decreta-calamidade-apos-desabamentos>)
-- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana-90377>)
-- 📰 [Dívida do Santos chega a R$ 1,3 bilhão](<https://www.rcwtv.com.br/noticia/divida-do-santos-chega-a-r-1-3-bilhao>)
-- 📰 [Moradores questionam qualidade de serviço na rua Major Maximiano](<https://www.rcwtv.com.br/noticia/moradores-questionam-qualidade-de-servico-na-rua-major-maximiano>)
-- 📰 [BOMBA NA CIDADE DO GALO! Atlético muda comando, usa Sub-20 no Mineiro e vê “plano A” fechar com rival](<https://www.rcwtv.com.br/noticia/bomba-na-cidade-do-galo-atletico-muda-comando-usa-sub-20-no-mineiro-e-ve-plano-a-fechar-com-rival>)
-- 📰 [Empresa Guardiões do Resgate é condenada por irregularidades no transporte do SUS](<https://www.rcwtv.com.br/noticia/empresa-guardioes-do-resgate-e-condenada-por-irregularidades-no-transporte-do-sus>)
-- 📰 [Antigo Expominas vira FIEMG Expo Center com inauguração marcada para 28 de dezembro](<https://www.rcwtv.com.br/noticia/antigo-expominas-vira-fiemg-expo-center-com-inauguracao-marcada-para-28-de-dezembro>)
-- 📰 [Nova sede da Câmara de Juiz de Fora pode homenagear Itamar Franco](<https://www.rcwtv.com.br/noticia/nova-sede-da-camara-de-juiz-de-fora-pode-homenagear-itamar-franco>)
-- 📰 [Defesa civil interdita 54 casas no Granbery e no Borboleta](<https://www.rcwtv.com.br/noticia/defesa-civil-interdita-54-casas-no-granbery-e-no-borboleta>)
-- 📰 [Cadela Áquila auxilia Corpo de Bombeiros em buscas após fortes chuvas](<https://www.rcwtv.com.br/noticia/cadela-aquila-auxilia-corpo-de-bombeiros-em-buscas-apos-fortes-chuvas>)
+- 📰 [Polícia investiga feminicídio de mulher de 33 anos em distrito de Juiz de Fora](<https://www.rcwtv.com.br/noticia/policia-investiga-feminicidio-de-mulher-de-33-anos-em-distrito-de-juiz-de-fora>)
+- 📰 [Minas Gerais debate novas estratégias para a assistência farmacêutica em oncologia no SUS](<https://www.rcwtv.com.br/noticia/minas-gerais-debate-novas-estrategias-para-a-assistencia-farmaceutica-em-oncologia-no-sus>)
+- 📰 [Universidade Federal de Juiz de Fora abre inscrições para mestrados e doutorados](<https://www.rcwtv.com.br/noticia/universidade-federal-de-juiz-de-fora-abre-inscricoes-para-mestrados-e-doutorados>)
+- 📰 [Polícia Civil prende suspeito de série de furtos de veículos na capital e região](<https://www.rcwtv.com.br/noticia/policia-civil-prende-suspeito-de-serie-de-furtos-de-veiculos-na-capital-e-regiao>)
+- 📰 [Espetáculo os saltimbancos estreia no teatro paschoal Carlos magno em Juiz de Fora](<https://www.rcwtv.com.br/noticia/espetaculo-os-saltimbancos-estreia-no-teatro-paschoal-carlos-magno-em-juiz-de-fora>)
+- 📰 [JF Vôlei enfrenta o Ilhabela Milclean Vôlei nesta terça-feira pelo último jogo de 2026](<https://www.rcwtv.com.br/noticia/jf-volei-enfrenta-o-ilhabela-milclean-volei-nesta-terca-feira-pelo-ultimo-jogo-de-2026>)
+- 📰 [Juiz de Fora registra o maior volume de chuva em um único dia neste mês de dezembro](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-o-maior-volume-de-chuva-em-um-unico-dia-neste-mes-de-dezembro>)
+- 📰 [Minas Gerais inaugura sala de monitoramento climático com investimento de R$ 150 milhões em Belo Horizonte](<https://www.rcwtv.com.br/noticia/minas-gerais-inaugura-sala-de-monitoramento-climatico-com-investimento-de-r-150-milhoes-em-belo-horizonte>)
+- 📰 [Minas Gerais prorroga matrículas do Trilhas de Futuro até 08/01](<https://www.rcwtv.com.br/noticia/minas-gerais-prorroga-matriculas-do-trilhas-de-futuro-ate-08-01>)
+- 📰 [Estudantes do colégio João XXIII são premiados na olimpíada de matemática](<https://www.rcwtv.com.br/noticia/estudantes-do-colegio-joao-xxiii-sao-premiados-na-olimpiada-de-matematica>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
