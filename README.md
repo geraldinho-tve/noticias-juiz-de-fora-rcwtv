@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Cinco pessoas ficam feridas após desabamento de casa no bairro Borboleta](<https://www.rcwtv.com.br/noticia/cinco-pessoas-ficam-feridas-apos-desabamento-de-casa-no-bairro-borboleta>)
-- 📰 [Após domingo trágico, JF segue sob alerta laranja de tempestade com ventos de até 100 km/h](<https://www.rcwtv.com.br/noticia/apos-domingo-tragico-jf-segue-sob-alerta-laranja-de-tempestade-com-ventos-de-ate-100-km-h>)
-- 📰 [Justiça determina medidas emergenciais após derramamento de 5 mil litros de produto tóxico](<https://www.rcwtv.com.br/noticia/justica-determina-medidas-emergenciais-apos-derramamento-de-5-mil-litros-de-produto-toxico>)
-- 📰 [PRF apreende 19 tabletes de skunk em carro na BR-262 em Abre Campo](<https://www.rcwtv.com.br/noticia/prf-apreende-19-tabletes-de-skunk-em-carro-na-br-262-em-abre-campo>)
-- 📰 [Corpo de Bombeiros realiza passagem de comando em Resplendor](<https://www.rcwtv.com.br/noticia/corpo-de-bombeiros-realiza-passagem-de-comando-em-resplendor>)
-- 📰 [Governo de Minas fortalece programa de apoio à saúde mental para servidores estaduais](<https://www.rcwtv.com.br/noticia/governo-de-minas-fortalece-programa-de-apoio-a-saude-mental-para-servidores-estaduais>)
-- 📰 [Inauguração do Centro de Referência LGBTQIA+ Tynna Medsan é adiada após desabamentos](<https://www.rcwtv.com.br/noticia/inauguracao-do-centro-de-referencia-lgbtqia-tynna-medsan-e-adiada-apos-desabamentos>)
-- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana-90336>)
-- 📰 [Corpo de homem sem identificação é encontrado no Rio Paraibuna](<https://www.rcwtv.com.br/noticia/corpo-de-homem-sem-identificacao-e-encontrado-no-rio-paraibuna>)
-- 📰 [NFL: Panthers e Jaguars garantem divisões, Lions vencem Vikings e Ravens e Steelers empatam](<https://www.rcwtv.com.br/noticia/nfl-panthers-e-jaguars-garantem-divisoes-lions-vencem-vikings-e-ravens-e-steelers-empatam>)
+- 📰 [Defesa Civil intercala 54 unidades e decreta calamidade após desabamentos](<https://www.rcwtv.com.br/noticia/defesa-civil-intercala-54-unidades-e-decreta-calamidade-apos-desabamentos>)
+- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana-90377>)
+- 📰 [Dívida do Santos chega a R$ 1,3 bilhão](<https://www.rcwtv.com.br/noticia/divida-do-santos-chega-a-r-1-3-bilhao>)
+- 📰 [Moradores questionam qualidade de serviço na rua Major Maximiano](<https://www.rcwtv.com.br/noticia/moradores-questionam-qualidade-de-servico-na-rua-major-maximiano>)
+- 📰 [BOMBA NA CIDADE DO GALO! Atlético muda comando, usa Sub-20 no Mineiro e vê “plano A” fechar com rival](<https://www.rcwtv.com.br/noticia/bomba-na-cidade-do-galo-atletico-muda-comando-usa-sub-20-no-mineiro-e-ve-plano-a-fechar-com-rival>)
+- 📰 [Empresa Guardiões do Resgate é condenada por irregularidades no transporte do SUS](<https://www.rcwtv.com.br/noticia/empresa-guardioes-do-resgate-e-condenada-por-irregularidades-no-transporte-do-sus>)
+- 📰 [Antigo Expominas vira FIEMG Expo Center com inauguração marcada para 28 de dezembro](<https://www.rcwtv.com.br/noticia/antigo-expominas-vira-fiemg-expo-center-com-inauguracao-marcada-para-28-de-dezembro>)
+- 📰 [Nova sede da Câmara de Juiz de Fora pode homenagear Itamar Franco](<https://www.rcwtv.com.br/noticia/nova-sede-da-camara-de-juiz-de-fora-pode-homenagear-itamar-franco>)
+- 📰 [Defesa civil interdita 54 casas no Granbery e no Borboleta](<https://www.rcwtv.com.br/noticia/defesa-civil-interdita-54-casas-no-granbery-e-no-borboleta>)
+- 📰 [Cadela Áquila auxilia Corpo de Bombeiros em buscas após fortes chuvas](<https://www.rcwtv.com.br/noticia/cadela-aquila-auxilia-corpo-de-bombeiros-em-buscas-apos-fortes-chuvas>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
