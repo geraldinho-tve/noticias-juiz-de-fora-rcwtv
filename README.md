@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Moradores homenageiam motoristas de ônibus no fim de ano em Juiz de Fora](<https://www.rcwtv.com.br/noticia/moradores-homenageiam-motoristas-de-onibus-no-fim-de-ano-em-juiz-de-fora>)
-- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana-90454>)
-- 📰 [Moradores denunciam vazamento de esgoto no Jardim Esperança](<https://www.rcwtv.com.br/noticia/moradores-denunciam-vazamento-de-esgoto-no-jardim-esperanca>)
-- 📰 [Câmara de Juiz de Fora aprova política de enfrentamento à violência contra profissionais](<https://www.rcwtv.com.br/noticia/camara-de-juiz-de-fora-aprova-politica-de-enfrentamento-a-violencia-contra-profissionais>)
-- 📰 [CPI dos Repasses da Saúde abre prazo de 15 dias para entidades](<https://www.rcwtv.com.br/noticia/cpi-dos-repasses-da-saude-abre-prazo-de-15-dias-para-entidades>)
-- 📰 [Adolescente de 13 anos denuncia abuso sexual cometido pelo tio na Zona Sul](<https://www.rcwtv.com.br/noticia/adolescente-de-13-anos-denuncia-abuso-sexual-cometido-pelo-tio-na-zona-sul>)
-- 📰 [Câmara Municipal abre prazo para entidades enviarem documentos à CPI da Saúde](<https://www.rcwtv.com.br/noticia/camara-municipal-abre-prazo-para-entidades-enviarem-documentos-a-cpi-da-saude>)
-- 📰 [Passagem entre bairros Borboleta e Progresso enfrenta problemas](<https://www.rcwtv.com.br/noticia/passagem-entre-bairros-borboleta-e-progresso-enfrenta-problemas>)
-- 📰 [Homem é morto durante assalto a residência em Mar de Espanha](<https://www.rcwtv.com.br/noticia/homem-e-morto-durante-assalto-a-residencia-em-mar-de-espanha>)
-- 📰 [CPI do Saúde Servidor cobra movimentação financeira e documentos da PJF em 15 dias](<https://www.rcwtv.com.br/noticia/cpi-do-saude-servidor-cobra-movimentacao-financeira-e-documentos-da-pjf-em-15-dias>)
+- 📰 [Operação policial apreende 7,5 kg de drogas e prende duas pessoas em Juiz de Fora](<https://www.rcwtv.com.br/noticia/operacao-policial-apreende-7-5-kg-de-drogas-e-prende-duas-pessoas-em-juiz-de-fora>)
+- 📰 [Polícia Civil e Militar prendem quatro suspeitos por tráfico em Perdões](<https://www.rcwtv.com.br/noticia/policia-civil-e-militar-prendem-quatro-suspeitos-por-trafico-em-perdoes>)
+- 📰 [Endrick e o milhão de gols](<https://www.rcwtv.com.br/noticia/endrick-e-o-milhao-de-gols>)
+- 📰 [Homem investigado em 51 inquéritos por furto de veículos é preso em Barbacena](<https://www.rcwtv.com.br/noticia/homem-investigado-em-51-inqueritos-por-furto-de-veiculos-e-preso-em-barbacena>)
+- 📰 [JF Empregos abre vagas com salários de até R$ 2.000 e início imediato](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000-e-inicio-imediato>)
+- 📰 [Moradores organizam campanha de ajuda após desabamento no Borboleta](<https://www.rcwtv.com.br/noticia/moradores-organizam-campanha-de-ajuda-apos-desabamento-no-borboleta>)
+- 📰 [Carro cai de viaduto de 40 metros e deixa família ferida em Santos Dumont](<https://www.rcwtv.com.br/noticia/carro-cai-de-viaduto-de-40-metros-e-deixa-familia-ferida-em-santos-dumont>)
+- 📰 [SAMU atende quatro ocorrências graves na Zona da Mata entre 22/12 e 23/12](<https://www.rcwtv.com.br/noticia/samu-atende-quatro-ocorrencias-graves-na-zona-da-mata-entre-22-12-e-23-12>)
+- 📰 [Polícia Civil de Minas Gerais recebe doação de equipamentos hidráulicos](<https://www.rcwtv.com.br/noticia/policia-civil-de-minas-gerais-recebe-doacao-de-equipamentos-hidraulicos>)
+- 📰 [Corpo encontrado em açude de Juiz de Fora segue sem identificação](<https://www.rcwtv.com.br/noticia/corpo-encontrado-em-acude-de-juiz-de-fora-segue-sem-identificacao>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

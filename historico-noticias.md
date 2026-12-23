@@ -2301,3 +2301,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Portal JF Empregos atualiza quadro de vagas com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-atualiza-quadro-de-vagas-com-salarios-de-ate-r-2-000>) - *22/12/2026*
 - [Contrato de segurança de milhões e obra de Picasso desaparecida na UFJF](<https://www.rcwtv.com.br/noticia/contrato-de-seguranca-de-milhoes-e-obra-de-picasso-desaparecida-na-ufjf>) - *22/12/2026*
 
+### Atualização de 23/12/2026
+- [Operação policial apreende 7,5 kg de drogas e prende duas pessoas em Juiz de Fora](<https://www.rcwtv.com.br/noticia/operacao-policial-apreende-7-5-kg-de-drogas-e-prende-duas-pessoas-em-juiz-de-fora>) - *23/12/2026*
+- [Polícia Civil e Militar prendem quatro suspeitos por tráfico em Perdões](<https://www.rcwtv.com.br/noticia/policia-civil-e-militar-prendem-quatro-suspeitos-por-trafico-em-perdoes>) - *23/12/2026*
+- [Endrick e o milhão de gols](<https://www.rcwtv.com.br/noticia/endrick-e-o-milhao-de-gols>) - *23/12/2026*
+- [Homem investigado em 51 inquéritos por furto de veículos é preso em Barbacena](<https://www.rcwtv.com.br/noticia/homem-investigado-em-51-inqueritos-por-furto-de-veiculos-e-preso-em-barbacena>) - *23/12/2026*
+- [JF Empregos abre vagas com salários de até R$ 2.000 e início imediato](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000-e-inicio-imediato>) - *23/12/2026*
+- [Moradores organizam campanha de ajuda após desabamento no Borboleta](<https://www.rcwtv.com.br/noticia/moradores-organizam-campanha-de-ajuda-apos-desabamento-no-borboleta>) - *23/12/2026*
+- [Carro cai de viaduto de 40 metros e deixa família ferida em Santos Dumont](<https://www.rcwtv.com.br/noticia/carro-cai-de-viaduto-de-40-metros-e-deixa-familia-ferida-em-santos-dumont>) - *23/12/2026*
+- [SAMU atende quatro ocorrências graves na Zona da Mata entre 22/12 e 23/12](<https://www.rcwtv.com.br/noticia/samu-atende-quatro-ocorrencias-graves-na-zona-da-mata-entre-22-12-e-23-12>) - *23/12/2026*
+- [Polícia Civil de Minas Gerais recebe doação de equipamentos hidráulicos](<https://www.rcwtv.com.br/noticia/policia-civil-de-minas-gerais-recebe-doacao-de-equipamentos-hidraulicos>) - *23/12/2026*
+- [Corpo encontrado em açude de Juiz de Fora segue sem identificação](<https://www.rcwtv.com.br/noticia/corpo-encontrado-em-acude-de-juiz-de-fora-segue-sem-identificacao>) - *23/12/2026*
+- [JF define alta de 4,58% no IPTU 2027 com 10% de desconto à vista e isenção para atingidos](<https://www.rcwtv.com.br/noticia/jf-define-alta-de-4-58-no-iptu-2027-com-10-de-desconto-a-vista-e-isencao-para-atingidos>) - *23/12/2026*
+- [Carro despenca de viaduto de 40 metros e quatro pessoas ficam feridas](<https://www.rcwtv.com.br/noticia/carro-despenca-de-viaduto-de-40-metros-e-quatro-pessoas-ficam-feridas>) - *23/12/2026*
+- [Patriots chocam Arrowhead no fim, vencem Chiefs e derrubam invencibilidade de KC em casa](<https://www.rcwtv.com.br/noticia/patriots-chocam-arrowhead-no-fim-vencem-chiefs-e-derrubam-invencibilidade-de-kc-em-casa>) - *23/12/2026*
+- [Faculdade de Letras da UFJF promove primeira colônia de férias gratuita para adolescentes](<https://www.rcwtv.com.br/noticia/faculdade-de-letras-da-ufjf-promove-primeira-colonia-de-ferias-gratuita-para-adolescentes>) - *23/12/2026*
+- [Grave acidente na MGC 383 deixa vítima fatal em São Brás do Suaçuí](<https://www.rcwtv.com.br/noticia/grave-acidente-na-mgc-383-deixa-vitima-fatal-em-sao-bras-do-suacui>) - *23/12/2026*
+
