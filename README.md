@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Polícia investiga feminicídio de mulher de 33 anos em distrito de Juiz de Fora](<https://www.rcwtv.com.br/noticia/policia-investiga-feminicidio-de-mulher-de-33-anos-em-distrito-de-juiz-de-fora>)
-- 📰 [Minas Gerais debate novas estratégias para a assistência farmacêutica em oncologia no SUS](<https://www.rcwtv.com.br/noticia/minas-gerais-debate-novas-estrategias-para-a-assistencia-farmaceutica-em-oncologia-no-sus>)
-- 📰 [Universidade Federal de Juiz de Fora abre inscrições para mestrados e doutorados](<https://www.rcwtv.com.br/noticia/universidade-federal-de-juiz-de-fora-abre-inscricoes-para-mestrados-e-doutorados>)
-- 📰 [Polícia Civil prende suspeito de série de furtos de veículos na capital e região](<https://www.rcwtv.com.br/noticia/policia-civil-prende-suspeito-de-serie-de-furtos-de-veiculos-na-capital-e-regiao>)
-- 📰 [Espetáculo os saltimbancos estreia no teatro paschoal Carlos magno em Juiz de Fora](<https://www.rcwtv.com.br/noticia/espetaculo-os-saltimbancos-estreia-no-teatro-paschoal-carlos-magno-em-juiz-de-fora>)
-- 📰 [JF Vôlei enfrenta o Ilhabela Milclean Vôlei nesta terça-feira pelo último jogo de 2026](<https://www.rcwtv.com.br/noticia/jf-volei-enfrenta-o-ilhabela-milclean-volei-nesta-terca-feira-pelo-ultimo-jogo-de-2026>)
-- 📰 [Juiz de Fora registra o maior volume de chuva em um único dia neste mês de dezembro](<https://www.rcwtv.com.br/noticia/juiz-de-fora-registra-o-maior-volume-de-chuva-em-um-unico-dia-neste-mes-de-dezembro>)
-- 📰 [Minas Gerais inaugura sala de monitoramento climático com investimento de R$ 150 milhões em Belo Horizonte](<https://www.rcwtv.com.br/noticia/minas-gerais-inaugura-sala-de-monitoramento-climatico-com-investimento-de-r-150-milhoes-em-belo-horizonte>)
-- 📰 [Minas Gerais prorroga matrículas do Trilhas de Futuro até 08/01](<https://www.rcwtv.com.br/noticia/minas-gerais-prorroga-matriculas-do-trilhas-de-futuro-ate-08-01>)
-- 📰 [Estudantes do colégio João XXIII são premiados na olimpíada de matemática](<https://www.rcwtv.com.br/noticia/estudantes-do-colegio-joao-xxiii-sao-premiados-na-olimpiada-de-matematica>)
+- 📰 [Moradores homenageiam motoristas de ônibus no fim de ano em Juiz de Fora](<https://www.rcwtv.com.br/noticia/moradores-homenageiam-motoristas-de-onibus-no-fim-de-ano-em-juiz-de-fora>)
+- 📰 [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana-90454>)
+- 📰 [Moradores denunciam vazamento de esgoto no Jardim Esperança](<https://www.rcwtv.com.br/noticia/moradores-denunciam-vazamento-de-esgoto-no-jardim-esperanca>)
+- 📰 [Câmara de Juiz de Fora aprova política de enfrentamento à violência contra profissionais](<https://www.rcwtv.com.br/noticia/camara-de-juiz-de-fora-aprova-politica-de-enfrentamento-a-violencia-contra-profissionais>)
+- 📰 [CPI dos Repasses da Saúde abre prazo de 15 dias para entidades](<https://www.rcwtv.com.br/noticia/cpi-dos-repasses-da-saude-abre-prazo-de-15-dias-para-entidades>)
+- 📰 [Adolescente de 13 anos denuncia abuso sexual cometido pelo tio na Zona Sul](<https://www.rcwtv.com.br/noticia/adolescente-de-13-anos-denuncia-abuso-sexual-cometido-pelo-tio-na-zona-sul>)
+- 📰 [Câmara Municipal abre prazo para entidades enviarem documentos à CPI da Saúde](<https://www.rcwtv.com.br/noticia/camara-municipal-abre-prazo-para-entidades-enviarem-documentos-a-cpi-da-saude>)
+- 📰 [Passagem entre bairros Borboleta e Progresso enfrenta problemas](<https://www.rcwtv.com.br/noticia/passagem-entre-bairros-borboleta-e-progresso-enfrenta-problemas>)
+- 📰 [Homem é morto durante assalto a residência em Mar de Espanha](<https://www.rcwtv.com.br/noticia/homem-e-morto-durante-assalto-a-residencia-em-mar-de-espanha>)
+- 📰 [CPI do Saúde Servidor cobra movimentação financeira e documentos da PJF em 15 dias](<https://www.rcwtv.com.br/noticia/cpi-do-saude-servidor-cobra-movimentacao-financeira-e-documentos-da-pjf-em-15-dias>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

@@ -2284,3 +2284,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Polícia Militar prende suspeitos, apreende motos e munições em cinco cidades mineiras](<https://www.rcwtv.com.br/noticia/policia-militar-prende-suspeitos-apreende-motos-e-municoes-em-cinco-cidades-mineiras>) - *22/12/2026*
 - [Polícia Militar prende suspeitos e apreende drogas, arma e moto clonada em Ubá, Rio Pomba e Guarani](<https://www.rcwtv.com.br/noticia/policia-militar-prende-suspeitos-e-apreende-drogas-arma-e-moto-clonada-em-uba-rio-pomba-e-guarani>) - *22/12/2026*
 
+### Atualização de 22/12/2026
+- [Moradores homenageiam motoristas de ônibus no fim de ano em Juiz de Fora](<https://www.rcwtv.com.br/noticia/moradores-homenageiam-motoristas-de-onibus-no-fim-de-ano-em-juiz-de-fora>) - *22/12/2026*
+- [JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-nesta-semana-90454>) - *22/12/2026*
+- [Moradores denunciam vazamento de esgoto no Jardim Esperança](<https://www.rcwtv.com.br/noticia/moradores-denunciam-vazamento-de-esgoto-no-jardim-esperanca>) - *22/12/2026*
+- [Câmara de Juiz de Fora aprova política de enfrentamento à violência contra profissionais](<https://www.rcwtv.com.br/noticia/camara-de-juiz-de-fora-aprova-politica-de-enfrentamento-a-violencia-contra-profissionais>) - *22/12/2026*
+- [CPI dos Repasses da Saúde abre prazo de 15 dias para entidades](<https://www.rcwtv.com.br/noticia/cpi-dos-repasses-da-saude-abre-prazo-de-15-dias-para-entidades>) - *22/12/2026*
+- [Adolescente de 13 anos denuncia abuso sexual cometido pelo tio na Zona Sul](<https://www.rcwtv.com.br/noticia/adolescente-de-13-anos-denuncia-abuso-sexual-cometido-pelo-tio-na-zona-sul>) - *22/12/2026*
+- [Câmara Municipal abre prazo para entidades enviarem documentos à CPI da Saúde](<https://www.rcwtv.com.br/noticia/camara-municipal-abre-prazo-para-entidades-enviarem-documentos-a-cpi-da-saude>) - *22/12/2026*
+- [Passagem entre bairros Borboleta e Progresso enfrenta problemas](<https://www.rcwtv.com.br/noticia/passagem-entre-bairros-borboleta-e-progresso-enfrenta-problemas>) - *22/12/2026*
+- [Homem é morto durante assalto a residência em Mar de Espanha](<https://www.rcwtv.com.br/noticia/homem-e-morto-durante-assalto-a-residencia-em-mar-de-espanha>) - *22/12/2026*
+- [CPI do Saúde Servidor cobra movimentação financeira e documentos da PJF em 15 dias](<https://www.rcwtv.com.br/noticia/cpi-do-saude-servidor-cobra-movimentacao-financeira-e-documentos-da-pjf-em-15-dias>) - *22/12/2026*
+- [Portal JF Empregos abre oportunidades com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-oportunidades-com-salarios-de-ate-r-2-000-90445>) - *22/12/2026*
+- [Câmara de Juiz de Fora define mesa diretora da CPI do Saúde Servidor](<https://www.rcwtv.com.br/noticia/camara-de-juiz-de-fora-define-mesa-diretora-da-cpi-do-saude-servidor>) - *22/12/2026*
+- [Cursinho popular Garra da UFJF abre inscrições para 70 vagas gratuitas](<https://www.rcwtv.com.br/noticia/cursinho-popular-garra-da-ufjf-abre-inscricoes-para-70-vagas-gratuitas>) - *22/12/2026*
+- [Portal JF Empregos atualiza quadro de vagas com salários de até R$ 2.000](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-atualiza-quadro-de-vagas-com-salarios-de-ate-r-2-000>) - *22/12/2026*
+- [Contrato de segurança de milhões e obra de Picasso desaparecida na UFJF](<https://www.rcwtv.com.br/noticia/contrato-de-seguranca-de-milhoes-e-obra-de-picasso-desaparecida-na-ufjf>) - *22/12/2026*
+
