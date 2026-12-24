@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Operação policial apreende 7,5 kg de drogas e prende duas pessoas em Juiz de Fora](<https://www.rcwtv.com.br/noticia/operacao-policial-apreende-7-5-kg-de-drogas-e-prende-duas-pessoas-em-juiz-de-fora>)
-- 📰 [Polícia Civil e Militar prendem quatro suspeitos por tráfico em Perdões](<https://www.rcwtv.com.br/noticia/policia-civil-e-militar-prendem-quatro-suspeitos-por-trafico-em-perdoes>)
-- 📰 [Endrick e o milhão de gols](<https://www.rcwtv.com.br/noticia/endrick-e-o-milhao-de-gols>)
-- 📰 [Homem investigado em 51 inquéritos por furto de veículos é preso em Barbacena](<https://www.rcwtv.com.br/noticia/homem-investigado-em-51-inqueritos-por-furto-de-veiculos-e-preso-em-barbacena>)
-- 📰 [JF Empregos abre vagas com salários de até R$ 2.000 e início imediato](<https://www.rcwtv.com.br/noticia/jf-empregos-abre-vagas-com-salarios-de-ate-r-2-000-e-inicio-imediato>)
-- 📰 [Moradores organizam campanha de ajuda após desabamento no Borboleta](<https://www.rcwtv.com.br/noticia/moradores-organizam-campanha-de-ajuda-apos-desabamento-no-borboleta>)
-- 📰 [Carro cai de viaduto de 40 metros e deixa família ferida em Santos Dumont](<https://www.rcwtv.com.br/noticia/carro-cai-de-viaduto-de-40-metros-e-deixa-familia-ferida-em-santos-dumont>)
-- 📰 [SAMU atende quatro ocorrências graves na Zona da Mata entre 22/12 e 23/12](<https://www.rcwtv.com.br/noticia/samu-atende-quatro-ocorrencias-graves-na-zona-da-mata-entre-22-12-e-23-12>)
-- 📰 [Polícia Civil de Minas Gerais recebe doação de equipamentos hidráulicos](<https://www.rcwtv.com.br/noticia/policia-civil-de-minas-gerais-recebe-doacao-de-equipamentos-hidraulicos>)
-- 📰 [Corpo encontrado em açude de Juiz de Fora segue sem identificação](<https://www.rcwtv.com.br/noticia/corpo-encontrado-em-acude-de-juiz-de-fora-segue-sem-identificacao>)
+- 📰 [Saúde mental no Natal: psicóloga orienta sobre empatia e apoio emocional](<https://www.rcwtv.com.br/noticia/saude-mental-no-natal-psicologa-orienta-sobre-empatia-e-apoio-emocional>)
+- 📰 [Padaria Trigofrios abre vaga de atendente de padaria em Juiz de Fora](<https://www.rcwtv.com.br/noticia/padaria-trigofrios-abre-vaga-de-atendente-de-padaria-em-juiz-de-fora>)
+- 📰 [Polícia desmantela laboratório de drogas em Juiz de Fora e prende mulher com 40 barras](<https://www.rcwtv.com.br/noticia/policia-desmantela-laboratorio-de-drogas-em-juiz-de-fora-e-prende-mulher-com-40-barras>)
+- 📰 [Gomes Metalúrgica abre vaga de Vendedor(a) no Centro](<https://www.rcwtv.com.br/noticia/gomes-metalurgica-abre-vaga-de-vendedor-a-no-centro>)
+- 📰 [Defesa Civil emite alerta de onda de calor em Juiz de Fora até o dia 31](<https://www.rcwtv.com.br/noticia/defesa-civil-emite-alerta-de-onda-de-calor-em-juiz-de-fora-ate-o-dia-31>)
+- 📰 [Polícia Militar apreende 86 barras de cocaína, armas e laboratório em ações na Zona da Mata](<https://www.rcwtv.com.br/noticia/policia-militar-apreende-86-barras-de-cocaina-armas-e-laboratorio-em-acoes-na-zona-da-mata>)
+- 📰 [Prefeitura assina contrato de R$ 35 milhões para segunda etapa de obras](<https://www.rcwtv.com.br/noticia/prefeitura-assina-contrato-de-r-35-milhoes-para-segunda-etapa-de-obras>)
+- 📰 [I9 Administradora de Condomínios abre vaga de secretária em Juiz de Fora](<https://www.rcwtv.com.br/noticia/i9-administradora-de-condominios-abre-vaga-de-secretaria-em-juiz-de-fora>)
+- 📰 [Incêndio em apartamento no Marumbi mobiliza o Corpo de Bombeiros](<https://www.rcwtv.com.br/noticia/incendio-em-apartamento-no-marumbi-mobiliza-o-corpo-de-bombeiros>)
+- 📰 [Indústria farmacêutica anuncia investimento de R$ 180 milhões no Norte de Minas](<https://www.rcwtv.com.br/noticia/industria-farmaceutica-anuncia-investimento-de-r-180-milhoes-no-norte-de-minas>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**
