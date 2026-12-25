@@ -2352,3 +2352,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Prefeitura de Juiz de Fora assina contrato de R$ 35 milhões para obras de macrodrenagem](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-assina-contrato-de-r-35-milhoes-para-obras-de-macrodrenagem>) - *24/12/2026*
 - [Aeroporto Internacional de Guarulhos registra filas após cancelamento de voos](<https://www.rcwtv.com.br/noticia/aeroporto-internacional-de-guarulhos-registra-filas-apos-cancelamento-de-voos>) - *24/12/2026*
 
+### Atualização de 25/12/2026
+- [Vaga de cozinheiro escolar aberta na empresa o Encantamento em Juiz de Fora](<https://www.rcwtv.com.br/noticia/vaga-de-cozinheiro-escolar-aberta-na-empresa-o-encantamento-em-juiz-de-fora>) - *25/12/2026*
+- [Bizzoca Alimentos abre vaga de vendedor externo em Juiz de Fora](<https://www.rcwtv.com.br/noticia/bizzoca-alimentos-abre-vaga-de-vendedor-externo-em-juiz-de-fora>) - *25/12/2026*
+- [O Encantamento abre vaga de chefe de cozinha no Centro](<https://www.rcwtv.com.br/noticia/o-encantamento-abre-vaga-de-chefe-de-cozinha-no-centro>) - *25/12/2026*
+- [O Encantamento abre vaga de cozinheiro com exigência de ensino médio](<https://www.rcwtv.com.br/noticia/o-encantamento-abre-vaga-de-cozinheiro-com-exigencia-de-ensino-medio>) - *25/12/2026*
+- [Ano de 2026 é marcado por tragédias climáticas e solidariedade em Juiz de Fora](<https://www.rcwtv.com.br/noticia/ano-de-2026-e-marcado-por-tragedias-climaticas-e-solidariedade-em-juiz-de-fora>) - *25/12/2026*
+- [Variante PJ.2.1 da covid-19 já foi detectada em todas as regiões do Brasil](<https://www.rcwtv.com.br/noticia/variante-pj-2-1-da-covid-19-ja-foi-detectada-em-todas-as-regioes-do-brasil>) - *25/12/2026*
+- [Restaurante abre vaga de maitre supervisor de atendimento em Juiz de Fora](<https://www.rcwtv.com.br/noticia/restaurante-abre-vaga-de-maitre-supervisor-de-atendimento-em-juiz-de-fora>) - *25/12/2026*
+- [CR Viagens e Excursões abre vagas para excursão rumo à posse presidencial em Brasília](<https://www.rcwtv.com.br/noticia/cr-viagens-e-excursoes-abre-vagas-para-excursao-rumo-a-posse-presidencial-em-brasilia>) - *25/12/2026*
+- [Governo do Distrito Federal sanciona lei que cria estatal para reestruturar o Banco de Brasília](<https://www.rcwtv.com.br/noticia/governo-do-distrito-federal-sanciona-lei-que-cria-estatal-para-reestruturar-o-banco-de-brasilia>) - *25/12/2026*
+- [Empresa o Encantamento abre vaga para copeiro e ASG em Juiz de Fora](<https://www.rcwtv.com.br/noticia/empresa-o-encantamento-abre-vaga-para-copeiro-e-asg-em-juiz-de-fora>) - *25/12/2026*
+- [Aeroporto da Zona da Mata espera receber 9,3 mil passageiros no fim de ano](<https://www.rcwtv.com.br/noticia/aeroporto-da-zona-da-mata-espera-receber-9-3-mil-passageiros-no-fim-de-ano>) - *25/12/2026*
+- [Restaurante abre vaga de garçom com salário de R$ 1.827 e comissão em Juiz de Fora](<https://www.rcwtv.com.br/noticia/restaurante-abre-vaga-de-garcom-com-salario-de-r-1-827-e-comissao-em-juiz-de-fora>) - *25/12/2026*
+- [Escritório o Encantamento abre vaga para assistente contábil no Centro](<https://www.rcwtv.com.br/noticia/escritorio-o-encantamento-abre-vaga-para-assistente-contabil-no-centro>) - *25/12/2026*
+- [Vaga de cozinheiro e produção abre no Empório Saint em Juiz de Fora](<https://www.rcwtv.com.br/noticia/vaga-de-cozinheiro-e-producao-abre-no-emporio-saint-em-juiz-de-fora>) - *25/12/2026*
+- [Portal JF Empregos abre cinco vagas de auxiliar de sala na empresa o Encantamento no Centro](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-cinco-vagas-de-auxiliar-de-sala-na-empresa-o-encantamento-no-centro>) - *25/12/2026*
+
