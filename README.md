@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
+- 📰 [Resumo do Dia em Juiz de Fora (25/12): calor, vagas e serviços](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-25-12-calor-vagas-e-servicos>)
+- 📰 [Crise financeira interfere no planejamento da reapresentação do Corinthians](<https://www.rcwtv.com.br/noticia/crise-financeira-interfere-no-planejamento-da-reapresentacao-do-corinthians>)
+- 📰 [Juiz de Fora passa dos 36 graus no Natal e registra forte calor](<https://www.rcwtv.com.br/noticia/juiz-de-fora-passa-dos-36-graus-no-natal-e-registra-forte-calor>)
+- 📰 [Banco do Brasil começa a vender o eSIM Correios Celular diretamente por aplicativo](<https://www.rcwtv.com.br/noticia/banco-do-brasil-comeca-a-vender-o-esim-correios-celular-diretamente-por-aplicativo>)
+- 📰 [Boletim InfoGripe da Fiocruz aponta aumento de SRAG em seis estados do país](<https://www.rcwtv.com.br/noticia/boletim-infogripe-da-fiocruz-aponta-aumento-de-srag-em-seis-estados-do-pais>)
 - 📰 [Vaga de cozinheiro escolar aberta na empresa o Encantamento em Juiz de Fora](<https://www.rcwtv.com.br/noticia/vaga-de-cozinheiro-escolar-aberta-na-empresa-o-encantamento-em-juiz-de-fora>)
 - 📰 [Bizzoca Alimentos abre vaga de vendedor externo em Juiz de Fora](<https://www.rcwtv.com.br/noticia/bizzoca-alimentos-abre-vaga-de-vendedor-externo-em-juiz-de-fora>)
 - 📰 [O Encantamento abre vaga de chefe de cozinha no Centro](<https://www.rcwtv.com.br/noticia/o-encantamento-abre-vaga-de-chefe-de-cozinha-no-centro>)
 - 📰 [O Encantamento abre vaga de cozinheiro com exigência de ensino médio](<https://www.rcwtv.com.br/noticia/o-encantamento-abre-vaga-de-cozinheiro-com-exigencia-de-ensino-medio>)
 - 📰 [Ano de 2026 é marcado por tragédias climáticas e solidariedade em Juiz de Fora](<https://www.rcwtv.com.br/noticia/ano-de-2026-e-marcado-por-tragedias-climaticas-e-solidariedade-em-juiz-de-fora>)
-- 📰 [Variante PJ.2.1 da covid-19 já foi detectada em todas as regiões do Brasil](<https://www.rcwtv.com.br/noticia/variante-pj-2-1-da-covid-19-ja-foi-detectada-em-todas-as-regioes-do-brasil>)
-- 📰 [Restaurante abre vaga de maitre supervisor de atendimento em Juiz de Fora](<https://www.rcwtv.com.br/noticia/restaurante-abre-vaga-de-maitre-supervisor-de-atendimento-em-juiz-de-fora>)
-- 📰 [CR Viagens e Excursões abre vagas para excursão rumo à posse presidencial em Brasília](<https://www.rcwtv.com.br/noticia/cr-viagens-e-excursoes-abre-vagas-para-excursao-rumo-a-posse-presidencial-em-brasilia>)
-- 📰 [Governo do Distrito Federal sanciona lei que cria estatal para reestruturar o Banco de Brasília](<https://www.rcwtv.com.br/noticia/governo-do-distrito-federal-sanciona-lei-que-cria-estatal-para-reestruturar-o-banco-de-brasilia>)
-- 📰 [Empresa o Encantamento abre vaga para copeiro e ASG em Juiz de Fora](<https://www.rcwtv.com.br/noticia/empresa-o-encantamento-abre-vaga-para-copeiro-e-asg-em-juiz-de-fora>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

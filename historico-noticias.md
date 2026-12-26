@@ -2369,3 +2369,10 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Vaga de cozinheiro e produção abre no Empório Saint em Juiz de Fora](<https://www.rcwtv.com.br/noticia/vaga-de-cozinheiro-e-producao-abre-no-emporio-saint-em-juiz-de-fora>) - *25/12/2026*
 - [Portal JF Empregos abre cinco vagas de auxiliar de sala na empresa o Encantamento no Centro](<https://www.rcwtv.com.br/noticia/portal-jf-empregos-abre-cinco-vagas-de-auxiliar-de-sala-na-empresa-o-encantamento-no-centro>) - *25/12/2026*
 
+### Atualização de 25/12/2026
+- [Resumo do Dia em Juiz de Fora (25/12): calor, vagas e serviços](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-25-12-calor-vagas-e-servicos>) - *25/12/2026*
+- [Crise financeira interfere no planejamento da reapresentação do Corinthians](<https://www.rcwtv.com.br/noticia/crise-financeira-interfere-no-planejamento-da-reapresentacao-do-corinthians>) - *25/12/2026*
+- [Juiz de Fora passa dos 36 graus no Natal e registra forte calor](<https://www.rcwtv.com.br/noticia/juiz-de-fora-passa-dos-36-graus-no-natal-e-registra-forte-calor>) - *25/12/2026*
+- [Banco do Brasil começa a vender o eSIM Correios Celular diretamente por aplicativo](<https://www.rcwtv.com.br/noticia/banco-do-brasil-comeca-a-vender-o-esim-correios-celular-diretamente-por-aplicativo>) - *25/12/2026*
+- [Boletim InfoGripe da Fiocruz aponta aumento de SRAG em seis estados do país](<https://www.rcwtv.com.br/noticia/boletim-infogripe-da-fiocruz-aponta-aumento-de-srag-em-seis-estados-do-pais>) - *25/12/2026*
+
