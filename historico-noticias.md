@@ -2376,3 +2376,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Banco do Brasil começa a vender o eSIM Correios Celular diretamente por aplicativo](<https://www.rcwtv.com.br/noticia/banco-do-brasil-comeca-a-vender-o-esim-correios-celular-diretamente-por-aplicativo>) - *25/12/2026*
 - [Boletim InfoGripe da Fiocruz aponta aumento de SRAG em seis estados do país](<https://www.rcwtv.com.br/noticia/boletim-infogripe-da-fiocruz-aponta-aumento-de-srag-em-seis-estados-do-pais>) - *25/12/2026*
 
+### Atualização de 26/12/2026
+- [Semana 16 da NFL pega fogo no Natal. Vitórias dramáticas de Texans e Bears nos segundos finais](<https://www.rcwtv.com.br/noticia/semana-16-da-nfl-pega-fogo-no-natal-vitorias-dramaticas-de-texans-e-bears-nos-segundos-finais>) - *26/12/2026*
+- [Boston Celtics tritura o Miami Heat no Natal e chega a sua 11ª vitória consecutiva](<https://www.rcwtv.com.br/noticia/boston-celtics-tritura-o-miami-heat-no-natal-e-chega-a-sua-11-vitoria-consecutiva>) - *26/12/2026*
+- [Prefeitura do Rio mantém nível de Calor 5 pelo quarto dia consecutivo na cidade](<https://www.rcwtv.com.br/noticia/prefeitura-do-rio-mantem-nivel-de-calor-5-pelo-quarto-dia-consecutivo-na-cidade>) - *26/12/2026*
+- [Câmara Municipal de Juiz de Fora lamenta falecimento do ex-vereador Paulo Gutierrez](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-lamenta-falecimento-do-ex-vereador-paulo-gutierrez>) - *26/12/2026*
+- [JF Empregos reúne 12 vagas de trabalho em Juiz de Fora nesta data](<https://www.rcwtv.com.br/noticia/jf-empregos-reune-12-vagas-de-trabalho-em-juiz-de-fora-nesta-data>) - *26/12/2026*
+- [Universidade Federal de Juiz de Fora abre 500 vagas para pós-graduação](<https://www.rcwtv.com.br/noticia/universidade-federal-de-juiz-de-fora-abre-500-vagas-para-pos-graduacao>) - *26/12/2026*
+- [Vaga de Analista Administrativo-Financeiro na OHME em Juiz de Fora](<https://www.rcwtv.com.br/noticia/vaga-de-analista-administrativo-financeiro-na-ohme-em-juiz-de-fora>) - *26/12/2026*
+- [Knicks perde revanche da final da NBA para o Spurs e passa Natal com recorde negativo](<https://www.rcwtv.com.br/noticia/knicks-perde-revanche-da-final-da-nba-para-o-spurs-e-passa-natal-com-recorde-negativo>) - *26/12/2026*
+- [Bills vencem Broncos com TD heroico de DJ Moore no fim e encaminham liderança geral da AFC](<https://www.rcwtv.com.br/noticia/bills-vencem-broncos-com-td-heroico-de-dj-moore-no-fim-e-encaminham-lideranca-geral-da-afc>) - *26/12/2026*
+- [Light deve religar energia no Rio de Janeiro em 24 horas por decisão judicial](<https://www.rcwtv.com.br/noticia/light-deve-religar-energia-no-rio-de-janeiro-em-24-horas-por-decisao-judicial>) - *26/12/2026*
+- [Seahawks param Rams em quarta descida, vencem no Natal e se firmam nos playoffs da NFL](<https://www.rcwtv.com.br/noticia/seahawks-param-rams-em-quarta-descida-vencem-no-natal-e-se-firmam-nos-playoffs-da-nfl>) - *26/12/2026*
+- [Prepara Cursos abre vaga de estágio de recepção em Juiz de Fora com bolsa de R$ 600](<https://www.rcwtv.com.br/noticia/prepara-cursos-abre-vaga-de-estagio-de-recepcao-em-juiz-de-fora-com-bolsa-de-r-600>) - *26/12/2026*
+- [Mirante de Santana registra o Natal mais quente na capital paulista desde 1943](<https://www.rcwtv.com.br/noticia/mirante-de-santana-registra-o-natal-mais-quente-na-capital-paulista-desde-1943>) - *26/12/2026*
+- [Prepara Cursos abre vaga de estágio de recepção no Centro com bolsa de R$ 600](<https://www.rcwtv.com.br/noticia/prepara-cursos-abre-vaga-de-estagio-de-recepcao-no-centro-com-bolsa-de-r-600>) - *26/12/2026*
+- [Estripulia abre vaga de fiscal de loja com benefícios em Juiz de Fora](<https://www.rcwtv.com.br/noticia/estripulia-abre-vaga-de-fiscal-de-loja-com-beneficios-em-juiz-de-fora>) - *26/12/2026*
+
