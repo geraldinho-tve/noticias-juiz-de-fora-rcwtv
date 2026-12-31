@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Presidente Lula confirma os 41 nomes do seu novo gabinete ministerial](<https://www.rcwtv.com.br/noticia/presidente-lula-confirma-os-41-nomes-do-seu-novo-gabinete-ministerial>)
-- 📰 [Nova medida provisória não afeta prêmio da Mega da Virada que chega a R$ 1 bilhão](<https://www.rcwtv.com.br/noticia/nova-medida-provisoria-nao-afeta-premio-da-mega-da-virada-que-chega-a-r-1-bilhao>)
-- 📰 [Resumo do Dia em Juiz de Fora (30/12): empregos, obras e serviços](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-30-12-empregos-obras-e-servicos>)
-- 📰 [Clima e previsão do tempo em Juiz de Fora hoje (30/12): 19°C a 33°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-30-12-19-c-a-33-c-91023>)
-- 📰 [Peta Mineira Assada Crocante: Famosa no Interior e Fácil de Fazer no Forno](<https://www.rcwtv.com.br/noticia/peta-mineira-assada-crocante-famosa-no-interior-e-facil-de-fazer-no-forno>)
-- 📰 [Guarda Municipal de Juiz de Fora destina seis toneladas de alimentos ao Mesa Brasil](<https://www.rcwtv.com.br/noticia/guarda-municipal-de-juiz-de-fora-destina-seis-toneladas-de-alimentos-ao-mesa-brasil>)
-- 📰 [Lei Antidesmatamento entra em vigor e impacta exportações brasileiras](<https://www.rcwtv.com.br/noticia/lei-antidesmatamento-entra-em-vigor-e-impacta-exportacoes-brasileiras>)
-- 📰 [Prefeitura de Juiz de Fora realiza recomposição asfáltica em 31 bairros](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-realiza-recomposicao-asfaltica-em-31-bairros>)
-- 📰 [Alexandre de Moraes rejeita nova lei e mantém penas de aliados de Bolsonaro](<https://www.rcwtv.com.br/noticia/alexandre-de-moraes-rejeita-nova-lei-e-mantem-penas-de-aliados-de-bolsonaro>)
-- 📰 [Tesouro Nacional aponta que dívida pública federal subiu 1,82% em novembro](<https://www.rcwtv.com.br/noticia/tesouro-nacional-aponta-que-divida-publica-federal-subiu-1-82-em-novembro>)
+- 📰 [Clima e previsão do tempo em Juiz de Fora hoje (31/12): 20°C a 34°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-31-12-20-c-a-34-c-91049>)
+- 📰 [Operador Nacional do Sistema Elétrico planeja medidas para conter sobra de energia](<https://www.rcwtv.com.br/noticia/operador-nacional-do-sistema-eletrico-planeja-medidas-para-conter-sobra-de-energia>)
+- 📰 [Anvisa libera comercialização e uso de detergentes e desinfetantes Ypê de 2025](<https://www.rcwtv.com.br/noticia/anvisa-libera-comercializacao-e-uso-de-detergentes-e-desinfetantes-ype-de-2025>)
+- 📰 [Ambrosia Mineira Tradicional da Fazenda: Gruminhos Macios na Calda Dourada](<https://www.rcwtv.com.br/noticia/ambrosia-mineira-tradicional-da-fazenda-gruminhos-macios-na-calda-dourada>)
+- 📰 [Byanca Brasil é nomeada Rainha da América 2026](<https://www.rcwtv.com.br/noticia/byanca-brasil-e-nomeada-rainha-da-america-2026>)
+- 📰 [Câmara Municipal de Juiz de Fora lamenta morte de Paulo Noronha](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-lamenta-morte-de-paulo-noronha>)
+- 📰 [Governo renova desoneração da gasolina até 31 de janeiro com desconto menor](<https://www.rcwtv.com.br/noticia/governo-renova-desoneracao-da-gasolina-ate-31-de-janeiro-com-desconto-menor>)
+- 📰 [EPAMIG abre 257 vagas em concurso público após hiato de 20 anos](<https://www.rcwtv.com.br/noticia/epamig-abre-257-vagas-em-concurso-publico-apos-hiato-de-20-anos>)
+- 📰 [Prefeitura de Juiz de Fora destaca desafios e avanços na Saúde em 2026](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-destaca-desafios-e-avancos-na-saude-em-2026>)
+- 📰 [Sistema Fiemg amplia rede educacional e de saúde em Minas Gerais](<https://www.rcwtv.com.br/noticia/sistema-fiemg-amplia-rede-educacional-e-de-saude-em-minas-gerais>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

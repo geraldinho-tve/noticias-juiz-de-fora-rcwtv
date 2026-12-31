@@ -2515,3 +2515,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [40 dias até a Páscoa de 2027: veja as datas e um gesto simples para cada semana](<https://www.rcwtv.com.br/noticia/40-dias-ate-a-pascoa-de-2027-veja-as-datas-e-um-gesto-simples-para-cada-semana>) - *30/12/2026*
 - [UFJF enfrenta desafios em 2026 com obras e novos cursos](<https://www.rcwtv.com.br/noticia/ufjf-enfrenta-desafios-em-2026-com-obras-e-novos-cursos>) - *30/12/2026*
 
+### Atualização de 31/12/2026
+- [Clima e previsão do tempo em Juiz de Fora hoje (31/12): 20°C a 34°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-31-12-20-c-a-34-c-91049>) - *31/12/2026*
+- [Operador Nacional do Sistema Elétrico planeja medidas para conter sobra de energia](<https://www.rcwtv.com.br/noticia/operador-nacional-do-sistema-eletrico-planeja-medidas-para-conter-sobra-de-energia>) - *31/12/2026*
+- [Anvisa libera comercialização e uso de detergentes e desinfetantes Ypê de 2025](<https://www.rcwtv.com.br/noticia/anvisa-libera-comercializacao-e-uso-de-detergentes-e-desinfetantes-ype-de-2025>) - *31/12/2026*
+- [Ambrosia Mineira Tradicional da Fazenda: Gruminhos Macios na Calda Dourada](<https://www.rcwtv.com.br/noticia/ambrosia-mineira-tradicional-da-fazenda-gruminhos-macios-na-calda-dourada>) - *31/12/2026*
+- [Byanca Brasil é nomeada Rainha da América 2026](<https://www.rcwtv.com.br/noticia/byanca-brasil-e-nomeada-rainha-da-america-2026>) - *31/12/2026*
+- [Câmara Municipal de Juiz de Fora lamenta morte de Paulo Noronha](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-lamenta-morte-de-paulo-noronha>) - *31/12/2026*
+- [Governo renova desoneração da gasolina até 31 de janeiro com desconto menor](<https://www.rcwtv.com.br/noticia/governo-renova-desoneracao-da-gasolina-ate-31-de-janeiro-com-desconto-menor>) - *31/12/2026*
+- [EPAMIG abre 257 vagas em concurso público após hiato de 20 anos](<https://www.rcwtv.com.br/noticia/epamig-abre-257-vagas-em-concurso-publico-apos-hiato-de-20-anos>) - *31/12/2026*
+- [Prefeitura de Juiz de Fora destaca desafios e avanços na Saúde em 2026](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-destaca-desafios-e-avancos-na-saude-em-2026>) - *31/12/2026*
+- [Sistema Fiemg amplia rede educacional e de saúde em Minas Gerais](<https://www.rcwtv.com.br/noticia/sistema-fiemg-amplia-rede-educacional-e-de-saude-em-minas-gerais>) - *31/12/2026*
+- [Clima e previsão do tempo em Juiz de Fora hoje (31/12): 20°C a 34°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-31-12-20-c-a-34-c-91040>) - *31/12/2026*
+- [Doce de Abóbora com Coco Ralado: Sobremesa de Fazenda Que Combina com Queijo Minas](<https://www.rcwtv.com.br/noticia/doce-de-abobora-com-coco-ralado-sobremesa-de-fazenda-que-combina-com-queijo-minas>) - *31/12/2026*
+- [Guarda Municipal de Juiz de Fora registra ampliação de investimentos e tecnologia](<https://www.rcwtv.com.br/noticia/guarda-municipal-de-juiz-de-fora-registra-ampliacao-de-investimentos-e-tecnologia>) - *31/12/2026*
+- [Mega da Virada recebe apostas até 22h com prêmio estimado em R$ 1 bilhão](<https://www.rcwtv.com.br/noticia/mega-da-virada-recebe-apostas-ate-22h-com-premio-estimado-em-r-1-bilhao>) - *31/12/2026*
+- [Cuidados com a alimentação das crianças nas férias escolares exigem atenção dos pais](<https://www.rcwtv.com.br/noticia/cuidados-com-a-alimentacao-das-criancas-nas-ferias-escolares-exigem-atencao-dos-pais>) - *31/12/2026*
+
