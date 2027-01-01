@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
+- 📰 [Resumo do Dia em Juiz de Fora (31/12): serviços, Câmara e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-31-12-servicos-camara-e-vagas>)
+- 📰 [Clima e previsão do tempo em Juiz de Fora hoje (31/12): 20°C a 34°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-31-12-20-c-a-34-c-91055>)
+- 📰 [Bolo de Cenoura com Calda Crocante de Chocolate: Receita Afetiva sem Solar](<https://www.rcwtv.com.br/noticia/bolo-de-cenoura-com-calda-crocante-de-chocolate-receita-afetiva-sem-solar>)
+- 📰 [Bolsa Reciclagem repassa R$ 5,7 milhões a catadores em Minas Gerais](<https://www.rcwtv.com.br/noticia/bolsa-reciclagem-repassa-r-5-7-milhoes-a-catadores-em-minas-gerais>)
+- 📰 [Com filho de Hulk e promessas no radar, Galo fecha lista para a Copinha e deixa recado para a temporada](<https://www.rcwtv.com.br/noticia/com-filho-de-hulk-e-promessas-no-radar-galo-fecha-lista-para-a-copinha-e-deixa-recado-para-a-temporada>)
+- 📰 [Pudim de Leite Condensado sem Furinhos: Liso, Cremoso e Com Calda Brilhante](<https://www.rcwtv.com.br/noticia/pudim-de-leite-condensado-sem-furinhos-liso-cremoso-e-com-calda-brilhante>)
+- 📰 [Exigência de cadastro biométrico para benefícios sociais é adiada para 2027](<https://www.rcwtv.com.br/noticia/exigencia-de-cadastro-biometrico-para-beneficios-sociais-e-adiada-para-2027>)
+- 📰 [Corridas de rua marcam a virada do ano e inspiram metas para 2027 no país](<https://www.rcwtv.com.br/noticia/corridas-de-rua-marcam-a-virada-do-ano-e-inspiram-metas-para-2027-no-pais>)
+- 📰 [Cesama realiza reparos emergenciais em redes de água nesta quinta-feira](<https://www.rcwtv.com.br/noticia/cesama-realiza-reparos-emergenciais-em-redes-de-agua-nesta-quinta-feira>)
 - 📰 [Clima e previsão do tempo em Juiz de Fora hoje (31/12): 20°C a 34°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-31-12-20-c-a-34-c-91049>)
-- 📰 [Operador Nacional do Sistema Elétrico planeja medidas para conter sobra de energia](<https://www.rcwtv.com.br/noticia/operador-nacional-do-sistema-eletrico-planeja-medidas-para-conter-sobra-de-energia>)
-- 📰 [Anvisa libera comercialização e uso de detergentes e desinfetantes Ypê de 2025](<https://www.rcwtv.com.br/noticia/anvisa-libera-comercializacao-e-uso-de-detergentes-e-desinfetantes-ype-de-2025>)
-- 📰 [Ambrosia Mineira Tradicional da Fazenda: Gruminhos Macios na Calda Dourada](<https://www.rcwtv.com.br/noticia/ambrosia-mineira-tradicional-da-fazenda-gruminhos-macios-na-calda-dourada>)
-- 📰 [Byanca Brasil é nomeada Rainha da América 2026](<https://www.rcwtv.com.br/noticia/byanca-brasil-e-nomeada-rainha-da-america-2026>)
-- 📰 [Câmara Municipal de Juiz de Fora lamenta morte de Paulo Noronha](<https://www.rcwtv.com.br/noticia/camara-municipal-de-juiz-de-fora-lamenta-morte-de-paulo-noronha>)
-- 📰 [Governo renova desoneração da gasolina até 31 de janeiro com desconto menor](<https://www.rcwtv.com.br/noticia/governo-renova-desoneracao-da-gasolina-ate-31-de-janeiro-com-desconto-menor>)
-- 📰 [EPAMIG abre 257 vagas em concurso público após hiato de 20 anos](<https://www.rcwtv.com.br/noticia/epamig-abre-257-vagas-em-concurso-publico-apos-hiato-de-20-anos>)
-- 📰 [Prefeitura de Juiz de Fora destaca desafios e avanços na Saúde em 2026](<https://www.rcwtv.com.br/noticia/prefeitura-de-juiz-de-fora-destaca-desafios-e-avancos-na-saude-em-2026>)
-- 📰 [Sistema Fiemg amplia rede educacional e de saúde em Minas Gerais](<https://www.rcwtv.com.br/noticia/sistema-fiemg-amplia-rede-educacional-e-de-saude-em-minas-gerais>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

@@ -2532,3 +2532,14 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Mega da Virada recebe apostas até 22h com prêmio estimado em R$ 1 bilhão](<https://www.rcwtv.com.br/noticia/mega-da-virada-recebe-apostas-ate-22h-com-premio-estimado-em-r-1-bilhao>) - *31/12/2026*
 - [Cuidados com a alimentação das crianças nas férias escolares exigem atenção dos pais](<https://www.rcwtv.com.br/noticia/cuidados-com-a-alimentacao-das-criancas-nas-ferias-escolares-exigem-atencao-dos-pais>) - *31/12/2026*
 
+### Atualização de 31/12/2026
+- [Resumo do Dia em Juiz de Fora (31/12): serviços, Câmara e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-31-12-servicos-camara-e-vagas>) - *31/12/2026*
+- [Clima e previsão do tempo em Juiz de Fora hoje (31/12): 20°C a 34°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-31-12-20-c-a-34-c-91055>) - *31/12/2026*
+- [Bolo de Cenoura com Calda Crocante de Chocolate: Receita Afetiva sem Solar](<https://www.rcwtv.com.br/noticia/bolo-de-cenoura-com-calda-crocante-de-chocolate-receita-afetiva-sem-solar>) - *31/12/2026*
+- [Bolsa Reciclagem repassa R$ 5,7 milhões a catadores em Minas Gerais](<https://www.rcwtv.com.br/noticia/bolsa-reciclagem-repassa-r-5-7-milhoes-a-catadores-em-minas-gerais>) - *31/12/2026*
+- [Com filho de Hulk e promessas no radar, Galo fecha lista para a Copinha e deixa recado para a temporada](<https://www.rcwtv.com.br/noticia/com-filho-de-hulk-e-promessas-no-radar-galo-fecha-lista-para-a-copinha-e-deixa-recado-para-a-temporada>) - *31/12/2026*
+- [Pudim de Leite Condensado sem Furinhos: Liso, Cremoso e Com Calda Brilhante](<https://www.rcwtv.com.br/noticia/pudim-de-leite-condensado-sem-furinhos-liso-cremoso-e-com-calda-brilhante>) - *31/12/2026*
+- [Exigência de cadastro biométrico para benefícios sociais é adiada para 2027](<https://www.rcwtv.com.br/noticia/exigencia-de-cadastro-biometrico-para-beneficios-sociais-e-adiada-para-2027>) - *31/12/2026*
+- [Corridas de rua marcam a virada do ano e inspiram metas para 2027 no país](<https://www.rcwtv.com.br/noticia/corridas-de-rua-marcam-a-virada-do-ano-e-inspiram-metas-para-2027-no-pais>) - *31/12/2026*
+- [Cesama realiza reparos emergenciais em redes de água nesta quinta-feira](<https://www.rcwtv.com.br/noticia/cesama-realiza-reparos-emergenciais-em-redes-de-agua-nesta-quinta-feira>) - *31/12/2026*
+
