@@ -18,16 +18,16 @@ A **Rede de Canais Web TV (RCWTV)** é referência em apuração, transmissão e
 
 ## ⚡ Últimas Manchetes em Tempo Real
 <!-- RCWTV_FEED_START -->
-- 📰 [Resumo do Dia em Juiz de Fora (31/12): serviços, Câmara e vagas](<https://www.rcwtv.com.br/noticia/resumo-do-dia-em-juiz-de-fora-31-12-servicos-camara-e-vagas>)
-- 📰 [Clima e previsão do tempo em Juiz de Fora hoje (31/12): 20°C a 34°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-31-12-20-c-a-34-c-91055>)
-- 📰 [Bolo de Cenoura com Calda Crocante de Chocolate: Receita Afetiva sem Solar](<https://www.rcwtv.com.br/noticia/bolo-de-cenoura-com-calda-crocante-de-chocolate-receita-afetiva-sem-solar>)
-- 📰 [Bolsa Reciclagem repassa R$ 5,7 milhões a catadores em Minas Gerais](<https://www.rcwtv.com.br/noticia/bolsa-reciclagem-repassa-r-5-7-milhoes-a-catadores-em-minas-gerais>)
-- 📰 [Com filho de Hulk e promessas no radar, Galo fecha lista para a Copinha e deixa recado para a temporada](<https://www.rcwtv.com.br/noticia/com-filho-de-hulk-e-promessas-no-radar-galo-fecha-lista-para-a-copinha-e-deixa-recado-para-a-temporada>)
-- 📰 [Pudim de Leite Condensado sem Furinhos: Liso, Cremoso e Com Calda Brilhante](<https://www.rcwtv.com.br/noticia/pudim-de-leite-condensado-sem-furinhos-liso-cremoso-e-com-calda-brilhante>)
-- 📰 [Exigência de cadastro biométrico para benefícios sociais é adiada para 2027](<https://www.rcwtv.com.br/noticia/exigencia-de-cadastro-biometrico-para-beneficios-sociais-e-adiada-para-2027>)
-- 📰 [Corridas de rua marcam a virada do ano e inspiram metas para 2027 no país](<https://www.rcwtv.com.br/noticia/corridas-de-rua-marcam-a-virada-do-ano-e-inspiram-metas-para-2027-no-pais>)
-- 📰 [Cesama realiza reparos emergenciais em redes de água nesta quinta-feira](<https://www.rcwtv.com.br/noticia/cesama-realiza-reparos-emergenciais-em-redes-de-agua-nesta-quinta-feira>)
-- 📰 [Clima e previsão do tempo em Juiz de Fora hoje (31/12): 20°C a 34°C](<https://www.rcwtv.com.br/noticia/clima-e-previsao-do-tempo-em-juiz-de-fora-hoje-31-12-20-c-a-34-c-91049>)
+- 📰 [São Paulo desiste de contratação de Adson e exames médicos podem ter influenciado o desfecho](<https://www.rcwtv.com.br/noticia/sao-paulo-desiste-de-contratacao-de-adson-e-exames-medicos-podem-ter-influenciado-o-desfecho>)
+- 📰 [Fiocruz alerta para riscos de quedas de energia e água em ondas de calor no Rio de Janeiro](<https://www.rcwtv.com.br/noticia/fiocruz-alerta-para-riscos-de-quedas-de-energia-e-agua-em-ondas-de-calor-no-rio-de-janeiro>)
+- 📰 [Notificações de multas de trânsito passam a ser digitais no país](<https://www.rcwtv.com.br/noticia/notificacoes-de-multas-de-transito-passam-a-ser-digitais-no-pais>)
+- 📰 [De volta ao Palmeiras, Raphael Veiga ainda pode ser peça importante?](<https://www.rcwtv.com.br/noticia/de-volta-ao-palmeiras-raphael-veiga-ainda-pode-ser-peca-importante>)
+- 📰 [Rio de Janeiro começa 2027 com 40 mil imóveis sem energia elétrica e forte calor](<https://www.rcwtv.com.br/noticia/rio-de-janeiro-comeca-2027-com-40-mil-imoveis-sem-energia-eletrica-e-forte-calor>)
+- 📰 [Pamonha Assada de Tabuleiro: Prática, Molhadinha e Com Queijo Minas Derretido](<https://www.rcwtv.com.br/noticia/pamonha-assada-de-tabuleiro-pratica-molhadinha-e-com-queijo-minas-derretido>)
+- 📰 [São Paulo inicia nova gestão com Cícero Souza no futebol e Rafael Guanaes como técnico](<https://www.rcwtv.com.br/noticia/sao-paulo-inicia-nova-gestao-com-cicero-souza-no-futebol-e-rafael-guanaes-como-tecnico>)
+- 📰 [Banco Central exige cruzamento de dados e prevê corte de limite de cartão](<https://www.rcwtv.com.br/noticia/banco-central-exige-cruzamento-de-dados-e-preve-corte-de-limite-de-cartao>)
+- 📰 [Dupla de gaúchos pedala 2 mil km de Porto Alegre ao DF para a posse de Lula](<https://www.rcwtv.com.br/noticia/dupla-de-gauchos-pedala-2-mil-km-de-porto-alegre-ao-df-para-a-posse-de-lula>)
+- 📰 [Novo salário mínimo de R$ 1.743 entra em vigor nesta sexta-feira para trabalhadores](<https://www.rcwtv.com.br/noticia/novo-salario-minimo-de-r-1-743-entra-em-vigor-nesta-sexta-feira-para-trabalhadores>)
 <!-- RCWTV_FEED_END -->
 
 👉 **[📂 Clique aqui para acessar o Arquivo Histórico Permanente com todas as matérias](historico-noticias.md)**

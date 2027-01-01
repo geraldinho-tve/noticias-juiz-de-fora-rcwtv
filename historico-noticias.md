@@ -2543,3 +2543,20 @@ Registro permanente e cumulativo de reportagens de Juiz de Fora e Região mantid
 - [Corridas de rua marcam a virada do ano e inspiram metas para 2027 no país](<https://www.rcwtv.com.br/noticia/corridas-de-rua-marcam-a-virada-do-ano-e-inspiram-metas-para-2027-no-pais>) - *31/12/2026*
 - [Cesama realiza reparos emergenciais em redes de água nesta quinta-feira](<https://www.rcwtv.com.br/noticia/cesama-realiza-reparos-emergenciais-em-redes-de-agua-nesta-quinta-feira>) - *31/12/2026*
 
+### Atualização de 01/01/2027
+- [São Paulo desiste de contratação de Adson e exames médicos podem ter influenciado o desfecho](<https://www.rcwtv.com.br/noticia/sao-paulo-desiste-de-contratacao-de-adson-e-exames-medicos-podem-ter-influenciado-o-desfecho>) - *01/01/2027*
+- [Fiocruz alerta para riscos de quedas de energia e água em ondas de calor no Rio de Janeiro](<https://www.rcwtv.com.br/noticia/fiocruz-alerta-para-riscos-de-quedas-de-energia-e-agua-em-ondas-de-calor-no-rio-de-janeiro>) - *01/01/2027*
+- [Notificações de multas de trânsito passam a ser digitais no país](<https://www.rcwtv.com.br/noticia/notificacoes-de-multas-de-transito-passam-a-ser-digitais-no-pais>) - *01/01/2027*
+- [De volta ao Palmeiras, Raphael Veiga ainda pode ser peça importante?](<https://www.rcwtv.com.br/noticia/de-volta-ao-palmeiras-raphael-veiga-ainda-pode-ser-peca-importante>) - *01/01/2027*
+- [Rio de Janeiro começa 2027 com 40 mil imóveis sem energia elétrica e forte calor](<https://www.rcwtv.com.br/noticia/rio-de-janeiro-comeca-2027-com-40-mil-imoveis-sem-energia-eletrica-e-forte-calor>) - *01/01/2027*
+- [Pamonha Assada de Tabuleiro: Prática, Molhadinha e Com Queijo Minas Derretido](<https://www.rcwtv.com.br/noticia/pamonha-assada-de-tabuleiro-pratica-molhadinha-e-com-queijo-minas-derretido>) - *01/01/2027*
+- [São Paulo inicia nova gestão com Cícero Souza no futebol e Rafael Guanaes como técnico](<https://www.rcwtv.com.br/noticia/sao-paulo-inicia-nova-gestao-com-cicero-souza-no-futebol-e-rafael-guanaes-como-tecnico>) - *01/01/2027*
+- [Banco Central exige cruzamento de dados e prevê corte de limite de cartão](<https://www.rcwtv.com.br/noticia/banco-central-exige-cruzamento-de-dados-e-preve-corte-de-limite-de-cartao>) - *01/01/2027*
+- [Dupla de gaúchos pedala 2 mil km de Porto Alegre ao DF para a posse de Lula](<https://www.rcwtv.com.br/noticia/dupla-de-gauchos-pedala-2-mil-km-de-porto-alegre-ao-df-para-a-posse-de-lula>) - *01/01/2027*
+- [Novo salário mínimo de R$ 1.743 entra em vigor nesta sexta-feira para trabalhadores](<https://www.rcwtv.com.br/noticia/novo-salario-minimo-de-r-1-743-entra-em-vigor-nesta-sexta-feira-para-trabalhadores>) - *01/01/2027*
+- [Com show de Joe Burrow e Ja'Marr Chase, Bengals batem Ravens na prorrogação e levam a AFC North](<https://www.rcwtv.com.br/noticia/com-show-de-joe-burrow-e-ja-marr-chase-bengals-batem-ravens-na-prorrogacao-e-levam-a-afc-north>) - *01/01/2027*
+- [Falta d'água gera protesto e bloqueio de rua no Monte Castelo na virada do ano em JF](<https://www.rcwtv.com.br/noticia/falta-d-agua-gera-protesto-e-bloqueio-de-rua-no-monte-castelo-na-virada-do-ano-em-jf>) - *01/01/2027*
+- [Curau de Milho Verde da Roça: Cremoso no Ponto Certo e Feito com Espiga Fresca](<https://www.rcwtv.com.br/noticia/curau-de-milho-verde-da-roca-cremoso-no-ponto-certo-e-feito-com-espiga-fresca>) - *01/01/2027*
+- [Ano Novo em Juiz de Fora: saiba o que funciona e o que fecha no feriado de 1º de janeiro](<https://www.rcwtv.com.br/noticia/ano-novo-em-juiz-de-fora-saiba-o-que-funciona-e-o-que-fecha-no-feriado-de-1-de-janeiro>) - *01/01/2027*
+- [Novas regras do pacote fiscal entram em vigor com foco em contas públicas](<https://www.rcwtv.com.br/noticia/novas-regras-do-pacote-fiscal-entram-em-vigor-com-foco-em-contas-publicas>) - *01/01/2027*
+
